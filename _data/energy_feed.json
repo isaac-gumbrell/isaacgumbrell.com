@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T16:02:04+08:00",
-  "generated_label": "28 Nov 2026, 4:18 PM AWST",
+  "generated_at": "2026-11-29T06:51:16+08:00",
+  "generated_label": "29 Nov 2026, 7:04 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -269,6 +269,32 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-11-27"
+    },
+    {
+      "id": "920e60498965",
+      "title": "Lower South Island upgrade project – longlist consultation",
+      "url": "https://www.transpower.co.nz/projects/lower-south-island-upgrade-project/lower-south-island-upgrade-project-longlist",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Transpower is consulting on a longlist of possible major transmission investments in the lower South Island, from Bluff to Twizel, including new lines, upgrades and non-transmission options such as batteries. Feedback closes 5 February 2027; webinar 4 December.",
+      "published": "2026-11-26",
+      "deadline": "2027-02-05",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "networks",
+        "reliability",
+        "renewables"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-11-29T06:51:16+08:00",
+      "due": "2027-02-05",
+      "actionable": true,
+      "sort_date": "2026-11-26"
     },
     {
       "id": "2c3cdd5df4da",
@@ -772,6 +798,31 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-11-26"
+    },
+    {
+      "id": "c0e07998a7fe",
+      "title": "Meridian backs Datagrid with US$30m investment and 140MW power option",
+      "url": "https://www.businessdesk.co.nz/energy/meridian-backs-datagrid-with-us30m-investment-and-140mw-power-option/XQ4FBUD53JCD7DPS54Q62BAC6Y/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Meridian Energy has paid US$30 million (NZ$54.6m) for an 11.27% stake in Datagrid and signed a 140MW power purchase option for its planned Southland data centre. Mercury bought a 12.7% stake in July 2026.",
+      "published": "2026-11-25",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "generation",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-11-29T06:51:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-25"
     },
     {
       "id": "1c9d7ad6cbce",
