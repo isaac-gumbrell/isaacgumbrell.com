@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T06:51:16+08:00",
-  "generated_label": "29 Nov 2026, 7:04 AM AWST",
+  "generated_at": "2026-11-29T21:32:16+08:00",
+  "generated_label": "29 Nov 2026, 9:50 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -44,6 +44,83 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "9bd1656ade6e",
+      "title": "More clean, reliable energy for Australia's electricity grid",
+      "url": "https://minister.dcceew.gov.au/wilson/media-releases/more-clean-reliable-energy-australias-electricity-grid",
+      "source": "DCCEEW (Minister for Climate Change and Energy)",
+      "jurisdiction": "NEM",
+      "category": "political",
+      "summary": "Bids opened for up to 5 GW of new renewable generation under CIS Tender 12, covering all NEM regions except NSW. Proponents must start the Developer Rating Scheme and a First Nations Set Aside applies; bids close 5 February 2027.",
+      "published": "",
+      "deadline": "2027-02-05",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "generation",
+        "renewables",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "2027-02-05",
+      "actionable": true,
+      "sort_date": "2026-11-29"
+    },
+    {
+      "id": "49738f589609",
+      "title": "Tony Chappel appointed new Clean Energy Regulator Chair and CEO",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/tony-chappel-appointed-new-clean-energy-regulator-chair-and-ceo",
+      "source": "DCCEEW (Minister for Climate Change and Energy)",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "Tony Chappel has been appointed Chair and CEO of the Clean Energy Regulator, the agency administering the Safeguard Mechanism, ACCU Scheme and renewable energy certificates.",
+      "published": "",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "emissions",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-29"
+    },
+    {
+      "id": "d6c9b6b09321",
+      "title": "Transpower releases its annual Integrated Transmission Plan",
+      "url": "https://www.transpower.co.nz/news/transpower-releases-its-annual-integrated-transmission-plan",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower has published its annual Integrated Transmission Plan, a suite of three documents setting out detailed grid plans for the next 10 years.",
+      "published": "",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "networks",
+        "generation",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-29"
+    },
     {
       "id": "2b5c429900b0",
       "title": "Bowen: Qld to blame for Australia missing emissions reductions targets",
@@ -269,6 +346,55 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-11-27"
+    },
+    {
+      "id": "c88fff4c558d",
+      "title": "BW Offshore confirms Barossa FPSO practical completion on track for next year",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540047/bw-offshore-confirm-barossa-fpso-practical-completion-track",
+      "source": "Energy News Bulletin",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "BW Offshore says practical completion of the Barossa floating production vessel remains on track for 2027 after delays and equipment problems. Barossa will backfill the Darwin LNG plant with gas from the field north of Australia.",
+      "published": "2026-11-26",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-26"
+    },
+    {
+      "id": "a6782e2b931a",
+      "title": "Untapped transmission capacity freed by dynamic battery load-sharing: report",
+      "url": "https://www.pv-magazine-australia.com/2026/11/26/untapped-transmission-capacity-freed-by-dynamic-battery-load-sharing-report/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "An IEEFA report finds coordinated operation of multiple battery reserves could unlock underutilised transmission capacity. It proposes a flexible battery and system integrity protection scheme portfolio to extend existing network support.",
+      "published": "2026-11-26",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-26"
     },
     {
       "id": "920e60498965",
