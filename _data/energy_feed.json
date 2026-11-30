@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:32:16+08:00",
-  "generated_label": "29 Nov 2026, 9:50 PM AWST",
+  "generated_at": "2026-11-30T11:32:34+08:00",
+  "generated_label": "30 Nov 2026, 11:48 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -44,6 +44,132 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "f89c5f5fa13c",
+      "title": "Queensland state utilities continue retreat from renewable assets, with the sale of $1.3 billion wind project",
+      "url": "https://reneweconomy.com.au/queensland-state-utilities-continue-retreat-from-renewable-assets-with-the-sale-of-1-3-billion-wind-project/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "CS Energy has agreed to sell the 284 MW Lotus Creek wind farm near Rockhampton, under construction and valued at $1.3 billion, to Tilt Renewables, while retaining an offtake for all its output. Price undisclosed.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-30"
+    },
+    {
+      "id": "6bd92fd483e2",
+      "title": "Pacific Hydro puts 2.3 GW wind, solar and battery pipeline up for sale in \"change of investment priorities\"",
+      "url": "https://reneweconomy.com.au/pacific-hydro-puts-2-3-gw-wind-solar-and-battery-pipeline-up-for-sale-in-change-of-investment-priorities/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Chinese-owned developer Pacific Hydro has launched a sale process for its 2.3 GW Australian portfolio of early-stage wind, solar and battery projects, saying it will pause building new projects.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "storage",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-30"
+    },
+    {
+      "id": "98daa4e8be51",
+      "title": "First ten turbines installed at state's only wind farm under construction",
+      "url": "https://reneweconomy.com.au/first-ten-turbines-installed-at-states-only-wind-farm-under-construction/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Ten of 69 turbines are now installed at Squadron Energy's 414 MW Uungula Wind Farm in central western NSW, the state's only wind farm under construction, with component deliveries pausing over Christmas.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-30"
+    },
+    {
+      "id": "950e58e90d4f",
+      "title": "New guidelines for managing defaults by small retailers with 1,000 ICPs or fewer",
+      "url": "https://www.ea.govt.nz/news/general-news/new-guidelines-for-managing-defaults-by-small-retailers-with-1000-icps-or-fewer/",
+      "source": "Electricity Authority (NZ)",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Electricity Authority has published guidelines for managing defaults by small retailers with 1,000 or fewer ICPs, reflecting amendments to the Electricity Industry Participation Code 2010.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "retail",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-30"
+    },
+    {
+      "id": "238dca532d99",
+      "title": "Bowen promises to give industry \"plenty of notice\" on future changes to bill-busting home battery rebate",
+      "url": "https://reneweconomy.com.au/bowen-promises-to-give-industry-plenty-of-notice-on-future-changes-to-bill-busting-home-battery-rebate/",
+      "source": "RenewEconomy",
+      "jurisdiction": "National",
+      "category": "political",
+      "summary": "Federal energy minister Chris Bowen says the solar and battery rebate scheme will be expanded in January to include 7 kWh systems, and tells industry any future changes will be announced with significant notice.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-30"
+    },
     {
       "id": "9bd1656ade6e",
       "title": "More clean, reliable energy for Australia's electricity grid",
@@ -96,30 +222,55 @@
       "sort_date": "2026-11-29"
     },
     {
-      "id": "d6c9b6b09321",
-      "title": "Transpower releases its annual Integrated Transmission Plan",
-      "url": "https://www.transpower.co.nz/news/transpower-releases-its-annual-integrated-transmission-plan",
-      "source": "Transpower",
-      "jurisdiction": "NZ",
+      "id": "b26b0232f8b7",
+      "title": "2026 South Australian Electricity Report",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/south-australian-advisory-functions",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
       "category": "report",
-      "summary": "Transpower has published its annual Integrated Transmission Plan, a suite of three documents setting out detailed grid plans for the next 10 years.",
-      "published": "",
+      "summary": "AEMO published its 2026 South Australian Electricity Report on 27 November, with data files, covering consumption and demand, rooftop PV, battery and EV impacts, committed supply, interconnector capacity and supply adequacy outlook for South Australia.",
+      "published": "2026-11-27",
       "deadline": "",
       "event_date": "",
-      "importance": "high",
+      "importance": "medium",
       "topics": [
-        "networks",
-        "generation",
-        "renewables"
+        "reliability",
+        "prices",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "aemo",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-27"
+    },
+    {
+      "id": "235c665e1d70",
+      "title": "News Bulletin 27 November 2026",
+      "url": "https://www.gasindustry.co.nz/about-us/news-and-publications/news/news-bulletin-27-november-2026/",
+      "source": "Gas Industry Co",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Gas Industry Co's bulletin confirms approval of the Critical Contingency Management Plan, an updated co-regulatory forum date and the appointment of Nigel Barbour as Independent Director.",
+      "published": "2026-11-27",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas",
+        "rules"
       ],
       "submission_required": false,
       "updated": "",
       "origin": "nz_market",
       "enriched": true,
-      "first_seen": "2026-11-29T21:32:16+08:00",
+      "first_seen": "2026-11-30T11:32:34+08:00",
       "due": "",
       "actionable": false,
-      "sort_date": "2026-11-29"
+      "sort_date": "2026-11-27"
     },
     {
       "id": "2b5c429900b0",
@@ -924,6 +1075,31 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-11-26"
+    },
+    {
+      "id": "a767862beb3b",
+      "title": "Commissioning works - WP2600224",
+      "url": "https://www.westernpower.com.au/resources-education/suppliers/tenders-and-registrations-of-interest/commissioning-works---wp2600224/",
+      "source": "Western Power",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Western Power is seeking expressions of interest from suitably qualified vendors for commissioning works delivered as part of its Integrated Delivery Team, covering Clean Energy Link projects, customer connections and housing growth works. EOI responses close 9 December 2026 at 4pm AWST.",
+      "published": "2026-11-25",
+      "deadline": "2026-12-09",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "2026-12-09",
+      "actionable": true,
+      "sort_date": "2026-11-25"
     },
     {
       "id": "c0e07998a7fe",
@@ -4074,6 +4250,31 @@
       "sort_date": "2026-11-17"
     },
     {
+      "id": "f71a1413d1f3",
+      "title": "Why SA power hit $1,001 at 06:40 on Monday",
+      "url": "https://nemiq.com.au/incident-notes/2026-11-16-sa1-price-spike",
+      "source": "NEMiQ",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "South Australia's power price spiked to $1,001/MWh on 16 November after a temporary AEMO constraint reversed the NSW-SA link and pushed exports to Victoria to 600 MW.",
+      "published": "2026-11-16",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "prices",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-16"
+    },
+    {
       "id": "d469e53c5a8a",
       "title": "Why SA power hit $3,120 at 14:35 on Thursday",
       "url": "https://nemiq.com.au/incident-notes/2026-11-12-sa1-price-spike",
@@ -4758,6 +4959,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-11-12"
+    },
+    {
+      "id": "02f4c43785aa",
+      "title": "Stokes fires off on gas supply fears",
+      "url": "https://www.businessnews.com.au/article/Stokes-fires-off-on-gas-supply-fears",
+      "source": "Business News",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Ryan Stokes has criticised the federal government's proposed gas reservation policy, following a dire Perth Basin warning from Hancock Prospecting.",
+      "published": "2026-11-11",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-11"
     },
     {
       "id": "8367e1876530",
@@ -8176,6 +8401,31 @@
       "sort_date": "2026-10-16"
     },
     {
+      "id": "3fac9d090bba",
+      "title": "Solar SunShot Round 3 – funding round open for expressions of interest",
+      "url": "https://arena.gov.au/funding/solar-sunshot-round-3/",
+      "source": "ARENA",
+      "jurisdiction": "National",
+      "category": "tender",
+      "summary": "ARENA has allocated up to $250 million for Solar SunShot Round 3, supporting commercial-scale manufacture of solar balance-of-plant and deployment technologies such as racking, robotics and prefabrication. EOIs opened 2 November 2026 and close 12 November 2027; projects typically seek $2–40 million.",
+      "published": "2026-10-15",
+      "deadline": "2027-11-12",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-11-30T11:32:34+08:00",
+      "due": "2027-11-12",
+      "actionable": true,
+      "sort_date": "2026-10-15"
+    },
+    {
       "id": "d9aff6dfcd58",
       "title": "Quarterly Carbon Market Report – September Quarter 2026 (data release)",
       "url": "https://www.cleanenergyregulator.gov.au/Infohub/Markets/quarterly-carbon-market-reports",
@@ -8936,6 +9186,32 @@
         "rules"
       ],
       "submission_required": true
+    },
+    {
+      "id": "d6c9b6b09321",
+      "title": "Transpower releases its annual Integrated Transmission Plan",
+      "url": "https://www.transpower.co.nz/news/transpower-releases-its-annual-integrated-transmission-plan",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower has published its annual Integrated Transmission Plan, a suite of three documents setting out detailed grid plans for the next 10 years.",
+      "published": "2026-09-25",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "networks",
+        "generation",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-09-25"
     },
     {
       "id": "6a081c288538",
