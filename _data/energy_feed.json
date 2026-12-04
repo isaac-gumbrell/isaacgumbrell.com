@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T14:06:45+08:00",
-  "generated_label": "4 Dec 2026, 2:23 PM AWST",
+  "generated_at": "2026-12-05T06:36:15+08:00",
+  "generated_label": "5 Dec 2026, 6:49 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -41,10 +41,155 @@
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
-    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "0e92a3343ed1",
+      "title": "Procurement of mobile substations",
+      "url": "https://www.australiantenders.com.au/tenders/633193/procurement-of-mobile-substations",
+      "source": "Western Power",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Western Power is seeking information from suppliers on standard and configurable mobile substation solutions, including high-voltage and medium-voltage switchgear, protection and control. Responses close 22 December 2026.",
+      "published": "",
+      "deadline": "2026-12-22",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "2026-12-22",
+      "actionable": true,
+      "sort_date": "2026-12-05"
+    },
+    {
+      "id": "84d167f90f8d",
+      "title": "Solar and wind self forecast submissions impacted in API glitch on 3rd December 2026",
+      "url": "https://wattclarity.com.au/articles/2026/12/solar-and-wind-self-forecast-submissions-impacted-in-api-glitch-on-3rd-december-2026/",
+      "source": "WattClarity",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Self-forecast submissions from wind and solar farms were blocked for about four hours during an AEMO API incident on 3 December, coinciding with frequency swings and a NSW spot price spike to $591/MWh.",
+      "published": "2026-12-04",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-04"
+    },
+    {
+      "id": "2451f63d1cc5",
+      "title": "Beetaloo Energy's Carpentaria gas facility to be ready commissioning this year",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540437/beetaloo-energy-completes-carpentaria-gas-plant",
+      "source": "Energy News Bulletin",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "Beetaloo Energy says construction of its Carpentaria gas facility is substantially complete and due for commissioning this year, as the Northern Territory leg of APA's NT–Queensland pipeline is referred for assessment.",
+      "published": "2026-12-04",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-04"
+    },
+    {
+      "id": "8dfc076b36fd",
+      "title": "Santos, Beach strike deal on Taroom assets",
+      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540438/santos-beach-strike-deal-taroom-assets",
+      "source": "Energy News Bulletin",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "Santos and Beach Energy have struck a deal covering Taroom Trough assets in Queensland, with Beach to hold a key well in the region including Lorelle-3/3H.",
+      "published": "2026-12-04",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-04"
+    },
+    {
+      "id": "6613b049fbad",
+      "title": "Green fuel project case build begins",
+      "url": "https://www.businessnews.com.au/article/Planning-for-25b-Yamatji-Veyter-renewable-fuel-project-begins",
+      "source": "Business News",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Planning and commercial work has begun on Yamatji Veyter's $2.5 billion renewable diesel plant near Geraldton, with technical studies under way.",
+      "published": "2026-12-04",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "emissions"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-04"
+    },
+    {
+      "id": "bc93378107ff",
+      "title": "Future Procurement Opportunity: Centralised CCTV Capability",
+      "url": "https://www.gets.govt.nz/TNZ/ExternalTenderDetails.htm?id=35775641",
+      "source": "Transpower New Zealand",
+      "jurisdiction": "NZ",
+      "category": "tender",
+      "summary": "Transpower advance notice of a registration of interest for centralised CCTV across its national substation estate, as the first stage of a two-step procurement. ROI expected on GETS by 11 January 2027.",
+      "published": "2026-12-04",
+      "deadline": "2027-01-08",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_opportunities",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "2027-01-08",
+      "actionable": true,
+      "sort_date": "2026-12-04"
+    },
     {
       "id": "4549a5fc01e7",
       "title": "Record renewables output and batteries protect grid as heatwave sparks highest ever demand levels",
@@ -172,6 +317,57 @@
       "due": "2026-12-09",
       "actionable": true,
       "sort_date": "2026-12-04"
+    },
+    {
+      "id": "4a47aef97b93",
+      "title": "Amending the reliability standard",
+      "url": "https://www.aemc.gov.au/rule-changes/amending-reliability-standard",
+      "source": "AEMC",
+      "jurisdiction": "NEM",
+      "category": "rule_change",
+      "summary": "AEMC draft rule, requested by the Reliability Panel, would set the NEM reliability standard at 0.003 per cent expected unserved energy from 1 July 2028 to 30 June 2032. Submissions on the draft determination close 21 January 2027.",
+      "published": "2026-12-03",
+      "deadline": "2027-01-21",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "reliability",
+        "prices",
+        "rules"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "2027-01-21",
+      "actionable": true,
+      "sort_date": "2026-12-03"
+    },
+    {
+      "id": "3910dd1cba68",
+      "title": "Fortescue paints astonishing vision of building 100 gigawatts of wind and solar each year",
+      "url": "https://reneweconomy.com.au/fortescue-paints-astonishing-vision-of-building-100-gigawatts-of-wind-and-solar-each-year/",
+      "source": "RenewEconomy",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Fortescue has outlined a Pilbara plan built around adding 100 GW of wind and solar a year to power its green energy and industrial ambitions.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
     },
     {
       "id": "4415e6a53235",
@@ -930,6 +1126,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-02"
+    },
+    {
+      "id": "110edad6c9ce",
+      "title": "WA business awarded $4.8m IAF grant for manufacturing facility",
+      "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/WA-business-awarded-$4.8m-IAF-grant-for-manufacturing-facility-20261201",
+      "source": "Government of Western Australia",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "WA business Wallis has been awarded a $4.8 million IAF grant to expand its manufacturing facility, including electrification of drill rigs and crew carriers plus on-site solar and battery storage to cut production emissions.",
+      "published": "2026-12-01",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "emissions"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-05T06:36:15+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-01"
     },
     {
       "id": "2c008dbefff3",
@@ -7198,32 +7419,6 @@
       "sort_date": "2026-11-10"
     },
     {
-      "id": "f2aac8ad83b5",
-      "title": "Electricity Flexibility Solutions - Queenstown Area",
-      "url": "https://www.gets.govt.nz/AURORA/ExternalTenderDetails.htm?id=33266735",
-      "source": "Aurora Energy (GETS)",
-      "jurisdiction": "NZ",
-      "category": "tender",
-      "summary": "Aurora Energy has an open registration of interest inviting flexibility providers to offer demand-side and distributed solutions in the Queenstown area as an alternative to network investment. Registrations remain open until 29 December 2028.",
-      "published": "",
-      "deadline": "2028-12-29",
-      "event_date": "",
-      "importance": "low",
-      "topics": [
-        "networks",
-        "consumer_energy",
-        "reliability"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "nz_opportunities",
-      "enriched": true,
-      "first_seen": "2026-11-10T16:31:22+08:00",
-      "due": "2028-12-29",
-      "actionable": true,
-      "sort_date": "2026-11-10"
-    },
-    {
       "id": "66a6ec66baf4",
       "title": "SEANZ Webinar - New Standards Round Up",
       "url": "https://www.seanz.org.nz/events-and-training",
@@ -11581,6 +11776,32 @@
       "submission_required": false
     },
     {
+      "id": "f2aac8ad83b5",
+      "title": "Electricity Flexibility Solutions - Queenstown Area",
+      "url": "https://www.gets.govt.nz/AURORA/ExternalTenderDetails.htm?id=33266735",
+      "source": "Aurora Energy (GETS)",
+      "jurisdiction": "NZ",
+      "category": "tender",
+      "summary": "Aurora Energy has an open registration of interest inviting flexibility providers to offer demand-side and distributed solutions in the Queenstown area as an alternative to network investment. Registrations remain open until 29 December 2028.",
+      "published": "2026-01-08",
+      "deadline": "2028-12-29",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks",
+        "consumer_energy",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_opportunities",
+      "enriched": true,
+      "first_seen": "2026-11-10T16:31:22+08:00",
+      "due": "2028-12-29",
+      "actionable": true,
+      "sort_date": "2026-01-08"
+    },
+    {
       "id": "c89b57097fa0",
       "title": "Electricity Flexibility Solutions - Upper Clutha Area",
       "url": "https://www.gets.govt.nz/AURORA/ExternalTenderDetails.htm?id=33266797",
@@ -11604,31 +11825,6 @@
       "due": "2028-12-29",
       "actionable": true,
       "sort_date": "2026-01-08"
-    },
-    {
-      "id": "03ea73907d00",
-      "title": "Solar for Apartment Residents (SoAR) Grant Program",
-      "url": "https://www.nsw.gov.au/grants-and-funding/solar-for-apartment-residents-soar-grant-program",
-      "source": "NSW Government",
-      "jurisdiction": "NEM",
-      "category": "tender",
-      "summary": "NSW owners corporations can apply for up to $150,000 (50% co-funding) to install shared rooftop solar on apartment buildings, funded through the Commonwealth Community Solar Banks Program. Applications close at 5pm on 4 December 2026 and projects must be finished by 30 April 2027.",
-      "published": "2025-02-28",
-      "deadline": "2026-12-04",
-      "event_date": "",
-      "importance": "low",
-      "topics": [
-        "consumer_energy",
-        "renewables"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "tenders",
-      "enriched": true,
-      "first_seen": "2026-11-10T15:26:09+08:00",
-      "due": "2026-12-04",
-      "actionable": true,
-      "sort_date": "2025-02-28"
     }
   ]
 }
