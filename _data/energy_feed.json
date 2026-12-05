@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T06:36:15+08:00",
-  "generated_label": "5 Dec 2026, 6:49 AM AWST",
+  "generated_at": "2026-12-05T22:30:24+08:00",
+  "generated_label": "5 Dec 2026, 10:44 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -41,9 +41,133 @@
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
+    {
+      "id": "42d5f6bbc77f",
+      "title": "Australia's first gigawatt-scale solar farm to start construction next year, to help power smelter",
+      "url": "https://reneweconomy.com.au/australias-first-gigawatt-scale-solar-farm-to-start-construction-next-year-will-help-power-smelter/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "European Energy's 1.1 GW Upper Calliope solar farm near Gladstone, a winner in the latest Capacity Investment Scheme tender, targets financial close in early 2027 and operations in 2029 under a 25-year Rio Tinto PPA.",
+      "published": "2026-12-05",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-05"
+    },
+    {
+      "id": "704fbfda2e61",
+      "title": "General Expression of Interest - Yathroo Wind Farm",
+      "url": "https://scryve.io/tenders/wa/general-expression-of-interest-yathroo-wind-farm-596354",
+      "source": "Neoen Australia (via Scryve)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Neoen is seeking expressions of interest for supply and construction opportunities on its up-to-500 MW Yathroo Wind Farm in the Shire of Dandaragan, with a co-located 400 MW/3,200 MWh battery. Responses close 30 December 2026.",
+      "published": "",
+      "deadline": "2026-12-30",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "generation",
+        "renewables",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "2026-12-30",
+      "actionable": true,
+      "sort_date": "2026-12-05"
+    },
+    {
+      "id": "51027ca02f75",
+      "title": "Supply of Transmission Line Poles - Blacksmith Project",
+      "url": "https://scryve.io/tenders/wa/supply-of-transmission-line-poles-blacksmith-project-633275",
+      "source": "PIOP Mine Co NL (via Scryve)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "PIOP Mine Co is inviting registrations of interest for design, fabrication, prototype testing and supply of transmission line poles and structures for its Blacksmith Project in the Pilbara. Registrations close 15 December 2026.",
+      "published": "",
+      "deadline": "2026-12-15",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "2026-12-15",
+      "actionable": true,
+      "sort_date": "2026-12-05"
+    },
+    {
+      "id": "1f19257c5a1c",
+      "title": "Thermal Oxidiser - Belisama Gas Project",
+      "url": "https://scryve.io/tenders/wa/thermal-oxidiser-belisama-gas-project-633520",
+      "source": "Hancock Energy (PBN) (via Scryve)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Hancock Energy (PBN) is seeking supply of a thermal oxidiser for the Belisama Gas Project in WA's Mid West, with enquiries via ICN Western Australia. No technical specification is available; submissions close 23 December 2026.",
+      "published": "",
+      "deadline": "2026-12-23",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "2026-12-23",
+      "actionable": true,
+      "sort_date": "2026-12-05"
+    },
+    {
+      "id": "deeb4f3a9dea",
+      "title": "Slug Catcher - Belisama Gas Project",
+      "url": "https://scryve.io/tenders/wa/slug-catcher-belisama-gas-project-633521",
+      "source": "Hancock Energy (PBN) (via Scryve)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Hancock Energy (PBN) is seeking supply of a slug catcher for the Belisama Gas Project in the Mid West, with enquiries via ICN Western Australia and no technical specification provided. Submissions close 23 December 2026.",
+      "published": "",
+      "deadline": "2026-12-23",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "2026-12-23",
+      "actionable": true,
+      "sort_date": "2026-12-05"
+    },
     {
       "id": "0e92a3343ed1",
       "title": "Procurement of mobile substations",
@@ -67,6 +191,31 @@
       "due": "2026-12-22",
       "actionable": true,
       "sort_date": "2026-12-05"
+    },
+    {
+      "id": "f7e99e7d1b90",
+      "title": "Western Power's summer preparations underway",
+      "url": "https://www.westernpower.com.au/news/western-powers-summer-preparations-underway/",
+      "source": "Western Power",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Western Power says it is investing around $1 billion a year in network maintenance and enhancement, with 31 emergency generators and two mobile high-injection units on standby for summer. Dynamic transformer rating has been enabled on more power transformers to allow extra load to be transferred.",
+      "published": "2026-12-04",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-04"
     },
     {
       "id": "84d167f90f8d",
@@ -317,6 +466,134 @@
       "due": "2026-12-09",
       "actionable": true,
       "sort_date": "2026-12-04"
+    },
+    {
+      "id": "36d12fece913",
+      "title": "Joint media release: Accelerating job creation in the Hunter",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-accelerating-job-creation-hunter",
+      "source": "DCCEEW (Minister for Climate Change and Energy)",
+      "jurisdiction": "National",
+      "category": "political",
+      "summary": "The federal government is investing to support development of Orica's Hunter Valley Hydrogen Hub and has opened consultation on creating industrial precincts to attract new low-emissions industries and jobs.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "hydrogen",
+        "emissions"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
+    },
+    {
+      "id": "beb26c0b20ae",
+      "title": "Notice - Synergy - Type 1 licence breaches",
+      "url": "https://www.erawa.com.au/sites/default/files/notice-synergy-type-1-licence-breaches-december-2026.pdf",
+      "source": "Economic Regulation Authority (WA)",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "The ERA has recorded breaches of Synergy's retail licence ERL1 after its new account system wrongly de-registered three life support customers between 18 August and 9 October 2026; all were reinstated. Synergy has 2,881 registered life support customers.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "retail",
+        "consumer_energy",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
+    },
+    {
+      "id": "03b05d6f4f0e",
+      "title": "8,000 MW of cost-effective capacity from V2G and home battery tech by 2035: report",
+      "url": "https://www.pv-magazine-australia.com/2026/12/03/8000-mw-of-cost-effective-capacity-from-v2g-and-home-battery-tech-by-2035-report/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "CSIRO's inaugural FlexCost report assesses 100 demand-side measures and finds vehicle-to-grid, home batteries and EV charging could supply 8,000 MW of cost-effective capacity across the NEM by 2035.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "storage",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
+    },
+    {
+      "id": "e6fe0cdcd0ce",
+      "title": "Renewable-powered data centres economical, Climateworks Centre reports",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540384/renewable-powered-centres-economical-climateworks-centre-reports",
+      "source": "Energy News Bulletin",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Climateworks Centre research finds data centres powered by renewables rather than gas can be up to 70 per cent cheaper to operate, as grid connection and demand pressures from data centres grow.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
+    },
+    {
+      "id": "660a9850fb67",
+      "title": "Bowen tells Liberal-led states to stay the course on energy transition",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540377/bowen-tells-liberal-led-stay-course-energy-transition",
+      "source": "Energy News Bulletin",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "Federal energy minister Chris Bowen has urged Liberal-led states to maintain the renewables rollout, following a new AEMC report warning electricity prices will rise unless the transition accelerates.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "prices",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
     },
     {
       "id": "4a47aef97b93",
@@ -747,6 +1024,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-03"
+    },
+    {
+      "id": "9f011dd6f50e",
+      "title": "DEC-62 Construction of Earthworks and Civils – Fortescue Decarbonisation Project: BESS Facility",
+      "url": "https://tendor.ai/tenders/icn_wp_165837--dec-62-construction-of-earthworks-and-civils",
+      "source": "Pilbara Energy Company (via Tendor)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Pilbara Energy Company is seeking contractors for earthworks and civils for a battery energy storage facility in the Pilbara, covering site clearing, access tracks, drainage and concrete footings. Tender opened 2 December and closes 18 December 2026.",
+      "published": "2026-12-02",
+      "deadline": "2026-12-18",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "storage",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "2026-12-18",
+      "actionable": true,
+      "sort_date": "2026-12-02"
     },
     {
       "id": "9cef0a324430",
@@ -4449,31 +4751,6 @@
       "sort_date": "2026-11-21"
     },
     {
-      "id": "2dfbb5d67bc7",
-      "title": "Service Provider List - energy-related services",
-      "url": "https://www.gets.govt.nz/EECA/ExternalTenderDetails.htm?id=31232412",
-      "source": "EECA (via GETS)",
-      "jurisdiction": "NZ",
-      "category": "tender",
-      "summary": "EECA's open Invitation to Register for a nationwide list of practitioners able to provide impartial energy and carbon management advice. Registration closes 30 May 2028.",
-      "published": "",
-      "deadline": "2028-05-30",
-      "event_date": "",
-      "importance": "low",
-      "topics": [
-        "consumer_energy",
-        "retail"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "nz_opportunities",
-      "enriched": true,
-      "first_seen": "2026-11-21T04:31:03+08:00",
-      "due": "2028-05-30",
-      "actionable": true,
-      "sort_date": "2026-11-21"
-    },
-    {
       "id": "83f2751437a0",
       "title": "Low Emissions Heavy Vehicle Fund",
       "url": "https://www.gets.govt.nz/EECA/ExternalTenderDetails.htm?id=29898765",
@@ -5824,7 +6101,7 @@
       "category": "event",
       "summary": "AEMC virtual public forum on Thursday 10 December 2026, 11am–12pm AEDT, covering its Security framework enhancements directions paper to be published the same day.",
       "published": "2026-11-18",
-      "deadline": "",
+      "deadline": "2026-04-16",
       "event_date": "2026-12-10",
       "importance": "medium",
       "topics": [
@@ -5836,7 +6113,7 @@
       "origin": "source",
       "enriched": true,
       "first_seen": "2026-11-19T04:41:05+08:00",
-      "due": "2026-12-10",
+      "due": "2026-04-16",
       "actionable": true,
       "sort_date": "2026-11-18"
     },
@@ -6709,31 +6986,6 @@
       "sort_date": "2026-11-14"
     },
     {
-      "id": "8be7ed80ca53",
-      "title": "Stress test disclosures due by 23 December 2026",
-      "url": "https://www.ea.govt.nz/news/general-news/stress-test-disclosures-due-by-23-december-2026/",
-      "source": "Electricity Authority (NZ)",
-      "jurisdiction": "NZ",
-      "category": "news",
-      "summary": "The Electricity Authority reminds wholesale market participants subject to the spot price risk (stress testing) regime that their quarterly financial exposure disclosures are due by 23 December 2026.",
-      "published": "",
-      "deadline": "",
-      "event_date": "",
-      "importance": "medium",
-      "topics": [
-        "prices",
-        "rules"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "source",
-      "enriched": true,
-      "first_seen": "2026-11-14T20:27:29+08:00",
-      "due": "",
-      "actionable": false,
-      "sort_date": "2026-11-14"
-    },
-    {
       "id": "be3ac7e4c5a3",
       "title": "National Hydrogen Regulatory Review – Public Consultation on National Hydrogen Regulatory Guidebook: Hydrogen Freight by Road",
       "url": "https://consult.dcceew.gov.au/national-hydrogen-regulatory-review-guidebooks",
@@ -7015,6 +7267,31 @@
       "sort_date": "2026-11-12"
     },
     {
+      "id": "8be7ed80ca53",
+      "title": "Stress test disclosures due by 23 December 2026",
+      "url": "https://www.ea.govt.nz/news/general-news/stress-test-disclosures-due-by-23-december-2026/",
+      "source": "Electricity Authority (NZ)",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Electricity Authority reminds wholesale market participants subject to the spot price risk (stress testing) regime that their quarterly financial exposure disclosures are due by 23 December 2026.",
+      "published": "2026-11-12",
+      "deadline": "2026-12-23",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "prices",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-11-14T20:27:29+08:00",
+      "due": "2026-12-23",
+      "actionable": true,
+      "sort_date": "2026-11-12"
+    },
+    {
       "id": "33f49e42a101",
       "title": "Implementation of the ECGS PASA, ERSAA and SoLR rule changes",
       "url": "https://www.aemo.com.au/consultations/current-and-closed-consultations/implementation-of-ecgs-pasa-ersaa-solr-rule-changes",
@@ -7238,6 +7515,32 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-11-11"
+    },
+    {
+      "id": "5be0eecdddd2",
+      "title": "Orion's CPP 2027 – draft decision",
+      "url": "https://www.comcom.govt.nz/regulated-industries/electricity-lines/projects/orions-cpp-2027/",
+      "source": "Commerce Commission",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Draft decision proposes allowing Orion about $1.35 billion of capital and operating expenditure over its five-year customised price-quality path from 1 April 2027, about 11% below the $1.5 billion sought. Submissions close 5pm, 8 December 2026; cross-submissions 23 December.",
+      "published": "2026-11-10",
+      "deadline": "2026-12-08",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "networks",
+        "prices",
+        "reliability"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-05T22:30:24+08:00",
+      "due": "2026-12-08",
+      "actionable": true,
+      "sort_date": "2026-11-10"
     },
     {
       "id": "c3cc9464008c",
@@ -11825,6 +12128,31 @@
       "due": "2028-12-29",
       "actionable": true,
       "sort_date": "2026-01-08"
+    },
+    {
+      "id": "2dfbb5d67bc7",
+      "title": "Service Provider List - energy-related services",
+      "url": "https://www.gets.govt.nz/EECA/ExternalTenderDetails.htm?id=31232412",
+      "source": "EECA (via GETS)",
+      "jurisdiction": "NZ",
+      "category": "tender",
+      "summary": "EECA's open Invitation to Register for a nationwide list of practitioners able to provide impartial energy and carbon management advice. Registration closes 30 May 2028.",
+      "published": "2025-04-02",
+      "deadline": "2028-05-30",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "consumer_energy",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_opportunities",
+      "enriched": true,
+      "first_seen": "2026-11-21T04:31:03+08:00",
+      "due": "2028-05-30",
+      "actionable": true,
+      "sort_date": "2025-04-02"
     }
   ]
 }
