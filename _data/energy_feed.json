@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T12:01:16+08:00",
-  "generated_label": "6 Dec 2026, 12:13 PM AWST",
+  "generated_at": "2026-12-07T05:57:44+08:00",
+  "generated_label": "7 Dec 2026, 6:09 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -41,9 +41,164 @@
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
+    {
+      "id": "4657331ccad3",
+      "title": "Preparing for new controllable load requirements",
+      "url": "https://www.ea.govt.nz/news/general-news/preparing-for-new-controllable-load-requirements/",
+      "source": "Electricity Authority (NZ)",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Electricity Authority reminds connected asset owners that CACTIS controllable load obligations, covering commissioning, testing and information disclosure, take effect on 1 July 2027.",
+      "published": "2026-12-07",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "rules",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-07"
+    },
+    {
+      "id": "2a825431b532",
+      "title": "Geothermal Drilling, Construction and Testing for High Wycombe Community Hub (RFT 2610)",
+      "url": "https://govmarket.com.au/tender/geothermal-drilling-construction-and-testing-for-high-wycombe-community-hub-rft-2610-",
+      "source": "City of Kalamunda (via GovMarket)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "City of Kalamunda tender for geothermal drilling, bore construction and testing to supply the High Wycombe Community Hub, with Stage 2 production and injection bores subject to Stage 1 outcomes. Responses close 16 December 2026.",
+      "published": "",
+      "deadline": "2026-12-16",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "2026-12-16",
+      "actionable": true,
+      "sort_date": "2026-12-07"
+    },
+    {
+      "id": "029340010805",
+      "title": "Draft 2027 Inputs, Assumptions and Scenarios Report – pre-submission webinar",
+      "url": "https://www.aemo.com.au/-/media/images/embargoed/embargoed_draft-2027-inputs-assumptions-and-scenarios-report.pdf?rev=53f98401addc45a3bb834592aaabd80f&sc_lang=en",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
+      "category": "event",
+      "summary": "AEMO webinar on 18 January 2027 covering the matters for consultation in its Draft 2027 Inputs, Assumptions and Scenarios Report, ahead of written submissions closing 4 February 2027.",
+      "published": "",
+      "deadline": "2027-02-04",
+      "event_date": "2027-01-18",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "networks",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "events",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "2027-01-18",
+      "actionable": true,
+      "sort_date": "2026-12-07"
+    },
+    {
+      "id": "f44c2d9792e0",
+      "title": "\"Worst outcome, worst time:\" Early cuts to battery rebate will forgo huge bill and grid savings, report warns",
+      "url": "https://reneweconomy.com.au/worst-outcome-worst-time-early-cuts-to-battery-rebate-will-forgo-huge-bill-and-grid-savings-report-warns/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Report warns scrapping the federal home battery rebate early could shut out almost 800,000 households from cheaper bills and cut grid cost savings.",
+      "published": "2026-12-06",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "storage",
+        "consumer_energy",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-06"
+    },
+    {
+      "id": "8b105666aa68",
+      "title": "Gas users face rising network charges and possible withdrawal of supply: GIC",
+      "url": "https://www.businessdesk.co.nz/energy/gas-users-face-rising-network-charges-and-possible-withdrawal-of-supply-gic/C7WVRLO3IJHDFD23JC52UY4M3Y/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Gas Industry Co warns remaining gas users face higher pipeline charges and possible loss of supply as customers leave, with household network charges in Auckland up 61% since 2021. It has presented options, including a decommissioning fund, to MBIE and the Commerce Commission.",
+      "published": "2026-12-06",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "prices",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-06"
+    },
+    {
+      "id": "beb822e07b55",
+      "title": "Why did a Christchurch property manager refer a landlord to an obscure power company?",
+      "url": "https://www.rnz.co.nz/news/business/3038330/why-did-a-christchurch-property-manager-refer-a-landlord-to-an-obscure-power-company",
+      "source": "RNZ",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "A Christchurch property manager's referral of a landlord to a small electricity retailer has highlighted what Consumer NZ calls a timid approach by the Electricity Authority to enforcing retailer compliance.",
+      "published": "2026-12-06",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "retail",
+        "consumer_energy",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-06"
+    },
     {
       "id": "5ede411509d7",
       "title": "More questions than answers from blanked-out LNG response",
@@ -216,6 +371,32 @@
       "due": "2026-12-22",
       "actionable": true,
       "sort_date": "2026-12-05"
+    },
+    {
+      "id": "8f07114d5b64",
+      "title": "Two new solar-battery hybrid projects join the queue for a federal green tick",
+      "url": "https://reneweconomy.com.au/two-new-solar-battery-hybrid-projects-join-the-queue-for-a-federal-green-tick/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "ARES's 130 MW Hampton Solar Park with 180 MW battery near Dubbo and British Solar Renewables' 400 MW Brushy Creek solar and battery project near Guyra have entered the EPBC approvals queue. Hampton's application is open for two weeks of public comment.",
+      "published": "2026-12-04",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "generation",
+        "storage",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-04"
     },
     {
       "id": "f7e99e7d1b90",
@@ -491,6 +672,31 @@
       "due": "2026-12-09",
       "actionable": true,
       "sort_date": "2026-12-04"
+    },
+    {
+      "id": "4e57e316eb34",
+      "title": "Electricity Authority lodges complaint over alleged Code breach",
+      "url": "https://www.ea.govt.nz/news/press-release/electricity-authority-lodges-complaint-over-alleged-code-breach/",
+      "source": "Electricity Authority",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Authority has complained to the Rulings Panel that Nova Energy breached Consumer Care Obligations by disconnecting premises in May and June 2025 where a medically dependent consumer may have lived. It is the first complaint under the obligations.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "retail",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
     },
     {
       "id": "36d12fece913",
@@ -1049,6 +1255,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-03"
+    },
+    {
+      "id": "290216e4f277",
+      "title": "Halocell secures federal support for next-gen solar manufacturing platform",
+      "url": "https://www.pv-magazine-australia.com/2026/12/02/halocell-secures-federal-support-for-next-gen-solar-manufacturing-platform/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "Halocell Energy has secured $2.9 million in federal funding to produce perovskite solar modules in Australia using roll-to-roll manufacturing.",
+      "published": "2026-12-02",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "generation",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-02"
     },
     {
       "id": "3791aac08939",
@@ -6220,6 +6451,31 @@
       "sort_date": "2026-11-18"
     },
     {
+      "id": "99ba60ab741a",
+      "title": "Wholesale market arrangements for battery energy storage systems (No 2) Amendment 2026",
+      "url": "https://www.ea.govt.nz/code-and-compliance/code-amendments/wholesale-market-arrangements-for-battery-energy-storage-systems-no-2/",
+      "source": "Electricity Authority",
+      "jurisdiction": "NZ",
+      "category": "rule_change",
+      "summary": "Code amendment made on 17 November 2026 correcting the date on which amended clause 13.12 takes effect for wholesale market arrangements for battery energy storage systems.",
+      "published": "2026-11-17",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "storage",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-17"
+    },
+    {
       "id": "718498e1caa3",
       "title": "Yindjibarndi Energy plots 2029 start for 1.5GW Baru Marnda build",
       "url": "https://www.businessnews.com.au/article/Yindjibarndi-Energy-plots-2029-start-for-15GW-Baru-Marnda-build",
@@ -7591,6 +7847,56 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-11-11"
+    },
+    {
+      "id": "18e39729f0f2",
+      "title": "State awards $15m for electrolyte manufacturing facility",
+      "url": "https://thewest.com.au/news/regional/firm-pitching-for-150m-kalgoorlie-boulder-vanadium-battery-gets-15m-state-grant-for-manufacturing-facility-c-23136501",
+      "source": "The West Australian",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "The proponent of a proposed $150 million vanadium battery energy storage system in Kalgoorlie-Boulder has been awarded $15 million in WA Government funding to build an electrolyte manufacturing facility in the state.",
+      "published": "2026-11-10",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-10"
+    },
+    {
+      "id": "e7a972119cc0",
+      "title": "TPM Operational Review – BBC Workstream: understanding the issues",
+      "url": "https://www.transpower.co.nz/our-work/industry/grid-pricing/tpm-operational-review/tpm-operational-review-bbc-workstream",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Transpower seeks feedback on a problem definition for benefit-based charges under the transmission pricing methodology, covering four problem statements. Consultation runs from 10 November to 11 December 2026.",
+      "published": "2026-11-10",
+      "deadline": "2026-12-11",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "prices",
+        "rules"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-07T05:57:44+08:00",
+      "due": "2026-12-11",
+      "actionable": true,
+      "sort_date": "2026-11-10"
     },
     {
       "id": "5be0eecdddd2",
@@ -12127,32 +12433,6 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-08-10"
-    },
-    {
-      "id": "36fd7d7cd903",
-      "title": "Consultation on proposed amendments Electricity Generation and Retail Corporation (EGRC) Scheme’s Wholesale Arrangements",
-      "url": "https://www.wa.gov.au/government/document-collections/consultation-proposed-amendments-electricity-generation-and-retail-corporation-egrc-schemes-wholesale-arrangements",
-      "source": "Energy Policy WA",
-      "jurisdiction": "WA",
-      "category": "consultation",
-      "summary": "Exposure draft of amendments to the EGRC Scheme's Wholesale Arrangements, putting into effect the ERA's 2025 review recommendations on how Synergy publishes its standard product pricing and on buy-side restrictions for entities with market power. Consultation closed on 9 June 2026; the amendments will then go to the Minister for Energy to be made.",
-      "published": "2026-06-09",
-      "deadline": "2026-06-09",
-      "event_date": "",
-      "importance": "medium",
-      "origin": "source",
-      "enriched": true,
-      "first_seen": "2026-11-10T11:10:33+08:00",
-      "due": "2026-06-09",
-      "actionable": true,
-      "sort_date": "2026-06-09",
-      "updated": "",
-      "topics": [
-        "rules",
-        "prices",
-        "retail"
-      ],
-      "submission_required": false
     },
     {
       "id": "f2aac8ad83b5",
