@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:30:24+08:00",
-  "generated_label": "5 Dec 2026, 10:44 PM AWST",
+  "generated_at": "2026-12-06T12:01:16+08:00",
+  "generated_label": "6 Dec 2026, 12:13 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -41,10 +41,35 @@
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
-    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "5ede411509d7",
+      "title": "More questions than answers from blanked-out LNG response",
+      "url": "https://www.rnz.co.nz/news/business/3037730/more-questions-than-answers-from-blanked-out-lng-response",
+      "source": "RNZ Business",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Official Information Act documents show MBIE withheld the detailed business case, Gateway review and risk assessment for the proposed LNG import terminal, which was rated high risk. A preferred provider was chosen in October, with delivery targeted for mid-2028.",
+      "published": "2026-12-06",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "reliability",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-06T12:01:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-06"
+    },
     {
       "id": "42d5f6bbc77f",
       "title": "Australia's first gigawatt-scale solar farm to start construction next year, to help power smelter",
@@ -1026,6 +1051,32 @@
       "sort_date": "2026-12-03"
     },
     {
+      "id": "3791aac08939",
+      "title": "Edify Energy secures backing for 480MWp hybrid projects",
+      "url": "https://utilitymagazine.com.au/edify-energy-secures-backing-for-480mwp-hybrid-projects/",
+      "source": "Utility Magazine",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Edify Energy's Ronald's Ridge and Callide solar-plus-battery hybrids in Queensland's Banana Shire have won Capacity Investment Scheme support, delivering 480MWp solar and 400MW/1600MWh of storage. They are Edify's eighth and ninth CIS-awarded projects.",
+      "published": "2026-12-02",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "storage",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-06T12:01:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-02"
+    },
+    {
       "id": "9f011dd6f50e",
       "title": "DEC-62 Construction of Earthworks and Civils – Fortescue Decarbonisation Project: BESS Facility",
       "url": "https://tendor.ai/tenders/icn_wp_165837--dec-62-construction-of-earthworks-and-civils",
@@ -1428,6 +1479,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-02"
+    },
+    {
+      "id": "119690e198c5",
+      "title": "Wind project facing court battle over brolgas and bats wins federal green tick",
+      "url": "https://reneweconomy.com.au/wind-project-facing-court-battle-over-brolgas-and-bats-wins-federal-green-tick/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Woolnorth Renewables' 400MW Mt Fyans wind farm near Mortlake in Victoria has received federal EPBC approval, adding to its state permit. The developer expects another 24-36 months before it reaches financial close and construction, with a state permit challenge still afoot.",
+      "published": "2026-12-01",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-06T12:01:16+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-01"
     },
     {
       "id": "110edad6c9ce",
