@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:50:41+08:00",
-  "generated_label": "12 Dec 2026, 5:03 PM AWST",
+  "generated_at": "2026-12-14T00:11:50+08:00",
+  "generated_label": "14 Dec 2026, 12:24 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -41,9 +41,114 @@
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "Electricity Authority (NZ) (https://www.ea.govt.nz/consultations/): Exceeded 30 redirects."
   ],
   "items": [
+    {
+      "id": "e4d4eddefa76",
+      "title": "DEC-63 33kV, PCS and BESS Construction - Fortescue Decarbonisation Project",
+      "url": "https://scryve.io/tenders/wa/dec-63-33kv-pcs-and-bess-construction-fortescue-decarbonisation-project-634025",
+      "source": "Pilbara Energy Company (via Scryve)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Pilbara Energy Company is seeking a contractor for the 33kV, power conversion system and battery energy storage construction package of the Fortescue Decarbonisation Project in the Pilbara. Submissions close 21 December 2026.",
+      "published": "",
+      "deadline": "2026-12-21",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "storage",
+        "networks",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "2026-12-21",
+      "actionable": true,
+      "sort_date": "2026-12-14"
+    },
+    {
+      "id": "3a0c2f0b965f",
+      "title": "REZ transmission line attracts 632 submissions, mostly from opponents who want it scrapped",
+      "url": "https://reneweconomy.com.au/rez-transmission-line-attracts-632-submissions-mostly-from-opponents-who-want-it-scrapped/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "EnergyCo's New England REZ 500 kV transmission project drew 632 submissions on its 889-page EIS, 85 per cent opposed, with most opponents seeking rejection of the line or upgrades to existing lines.",
+      "published": "2026-12-13",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "renewables",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-13"
+    },
+    {
+      "id": "76c677674be8",
+      "title": "Regulator says consumers can be confident as home battery complaints less than 1 pct of installs",
+      "url": "https://reneweconomy.com.au/regulator-says-consumers-can-be-confident-as-home-battery-complaints-less-than-1-pct-of-installs/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "The Clean Energy Regulator says 315 SRES referrals in 2025-26 equated to about 0.034 per cent of applications, and 0.53 per cent of batteries inspected this financial year were unsafe.",
+      "published": "2026-12-13",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "storage",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-13"
+    },
+    {
+      "id": "b4038143e9ab",
+      "title": "Household electricity spending rises $270 in two years despite using less",
+      "url": "https://www.businessdesk.co.nz/energy/household-electricity-spending-rises-270-in-two-years-despite-using-less/FPI2MWGK5VD4LAFZ2IBJ3KFTVQ/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "New Zealand households spend about $270 a year more on electricity than two years ago while buying 6.3% less, with network charges accounting for more than half the rise in unit costs. MBIE data attributes roughly 50% of advertised price increases to distribution charges and 10% to transmission.",
+      "published": "2026-12-13",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "prices",
+        "consumer_energy",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-13"
+    },
     {
       "id": "aa3cafba5dcb",
       "title": "Last panel screwed on at farmer-led solar and battery hybrid, with thousands of sheep to come",
@@ -94,6 +199,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-12"
+    },
+    {
+      "id": "b37bcef7bb16",
+      "title": "Energy Vault secures Australian grid approval for 1 GWh Stoney Creek BESS",
+      "url": "https://www.pv-magazine-australia.com/press-releases/energy-vault-secures-australian-grid-approval-for-1-gwh-stoney-creek-bess/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Energy Vault says it has secured Australian grid approval for its 1 GWh Stoney Creek battery energy storage project, clearing a key connection step ahead of construction and registration.",
+      "published": "2026-12-11",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-11"
     },
     {
       "id": "8ebdc8fc722b",
@@ -1736,6 +1865,57 @@
       "due": "2027-02-04",
       "actionable": true,
       "sort_date": "2026-12-08"
+    },
+    {
+      "id": "f18f226667f5",
+      "title": "Hundreds of residents left without power as Perth swelters through 41C day",
+      "url": "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968",
+      "source": "ABC News",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Perth's hottest day since February, 41.2C, left almost 2,000 homes and businesses without power at the peak, with later outages affecting about 3,500 properties near Australind and Eaton. Western Power crews restored supply as heatwave conditions and spot fires spread across the South West Interconnected System.",
+      "published": "2026-12-07",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-07"
+    },
+    {
+      "id": "431da7e92b0c",
+      "title": "Rulings Panel fines Transpower almost $585,000 for Code breach",
+      "url": "https://www.ea.govt.nz/news/press-release/rulings-panel-fines-transpower-almost-585000-for-code-breach/",
+      "source": "Electricity Authority",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Rulings Panel fined Transpower $584,375 plus costs after incorrect grid protection settings at its Huirangi substation cut power to 10,142 Taranaki connections in February 2023. It is the largest pecuniary penalty ordered by the Panel.",
+      "published": "2026-12-07",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "reliability",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-14T00:11:50+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-07"
     },
     {
       "id": "f973b492a8f4",
