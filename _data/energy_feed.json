@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T16:28:42+08:00",
-  "generated_label": "18 Dec 2026, 4:42 PM AWST",
+  "generated_at": "2026-12-19T04:37:44+08:00",
+  "generated_label": "19 Dec 2026, 4:49 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -44,6 +44,56 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "245bfbefdd71",
+      "title": "EIA Solar Forum",
+      "url": "https://www.eia.nz/events/",
+      "source": "Electricity Industry Association (EIA)",
+      "jurisdiction": "NZ",
+      "category": "event",
+      "summary": "Electricity Industry Association Solar Forum in Christchurch on 4 March 2027, one of the association's 2027 technical forums for the electricity supply industry. Member discounts apply.",
+      "published": "",
+      "deadline": "",
+      "event_date": "2027-03-04",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_opportunities",
+      "enriched": true,
+      "first_seen": "2026-12-19T04:37:44+08:00",
+      "due": "2027-03-04",
+      "actionable": true,
+      "sort_date": "2026-12-19"
+    },
+    {
+      "id": "be41e4fb9d57",
+      "title": "Data centre developers eye land prepped for failed utility-scale BESS projects",
+      "url": "https://www.pv-magazine-australia.com/2026/12/18/data-centre-developers-eye-land-prepped-for-failed-utility-scale-bess-projects/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Land broker Rok Solid says standalone battery sites that could not secure offtake, including 35-hectare sites at El Arish in Queensland and Blyth in South Australia, are being bought by data centre developers seeking substation-adjacent land.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "storage",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-19T04:37:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
+    },
     {
       "id": "72d549b426cc",
       "title": "AEPC_2026_18 Direction of Registered Facilities in Scarcity Conditions",
@@ -669,6 +719,32 @@
       "due": "2027-01-11",
       "actionable": true,
       "sort_date": "2026-12-18"
+    },
+    {
+      "id": "52eae8be6ae3",
+      "title": "Electricity Authority reports on non-discrimination obligations",
+      "url": "https://www.ea.govt.nz/news/press-release/electricity-authority-reports-on-non-discrimination-obligations/",
+      "source": "Electricity Authority",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Authority has published its first monitoring reports on the non-discrimination obligations imposed on Contact, Genesis, Mercury and Meridian in July 2026, covering hedge supply and retail price consistency. Open letters ask gentailers to improve disclosure before the September 2027 compliance certification.",
+      "published": "2026-12-17",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "retail",
+        "rules",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-19T04:37:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-17"
     },
     {
       "id": "995b1652b416",
