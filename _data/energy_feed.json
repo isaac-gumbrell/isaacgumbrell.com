@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:37:44+08:00",
-  "generated_label": "19 Dec 2026, 4:49 AM AWST",
+  "generated_at": "2026-12-19T21:22:53+08:00",
+  "generated_label": "19 Dec 2026, 9:34 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -68,6 +68,30 @@
       "due": "2027-03-04",
       "actionable": true,
       "sort_date": "2026-12-19"
+    },
+    {
+      "id": "6670650d476d",
+      "title": "Postcode data flags pinch points as EVs outpace chargers",
+      "url": "https://www.pv-magazine-australia.com/2026/12/18/ev-charger-capacity-and-ev-uptake-at-postcode-level-flags-network-pressure-points/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Data platform EVloop has forecast pressure points across the public EV charger network in coming months, with infrastructure rollout lagging record EV uptake.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-19T21:22:53+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
     },
     {
       "id": "be41e4fb9d57",
@@ -6767,6 +6791,32 @@
       "sort_date": "2026-12-03"
     },
     {
+      "id": "de087645bfee",
+      "title": "Synergy Virtual Power Plant supports energy system for first time",
+      "url": "https://www.wa.gov.au/government/media-statements/Cook%20Labor%20Government/Synergy-Virtual-Power-Plant-supports-energy-system-for-first-time-20261202",
+      "source": "Government of Western Australia",
+      "jurisdiction": "WA",
+      "category": "political",
+      "summary": "Synergy orchestrated more than 7,000 household batteries into a virtual power plant for the first time, delivering up to 30 MW during the evening peak. Participating customers receive bill credits of up to 70 cents per unit.",
+      "published": "2026-12-02",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "storage",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-19T21:22:53+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-02"
+    },
+    {
       "id": "ed85134bf043",
       "title": "Gas supply outlook falls again – 10,000 jobs at risk",
       "url": "https://www.businessdesk.co.nz/energy/gas-production-forecasts-cut-again-as-declining-supply-puts-10000-jobs-at-risk/FWDANRBI5ZATZHLMQIOAQFEIVA/",
@@ -10662,6 +10712,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-11-23"
+    },
+    {
+      "id": "0b81659d3914",
+      "title": "Firstgas buys Eastland Network for $260m",
+      "url": "https://www.businessdesk.co.nz/energy/firstgas-buys-eastland-network-for-260m/RAGUQ53A3FMY7FBE36P7LRZECM/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Firstgas has bought Eastland Network for $260 million, continuing its run of local infrastructure acquisitions.",
+      "published": "2026-11-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-19T21:22:53+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-22"
     },
     {
       "id": "ae9c85d72dda",
