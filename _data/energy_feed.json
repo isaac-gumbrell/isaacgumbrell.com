@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T21:22:53+08:00",
-  "generated_label": "19 Dec 2026, 9:34 PM AWST",
+  "generated_at": "2026-12-20T09:59:44+08:00",
+  "generated_label": "20 Dec 2026, 10:15 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -44,6 +44,32 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "8fa6598da0c2",
+      "title": "AEMO Quarterly Energy Dynamics: Q4 2026",
+      "url": "https://energy.unimelb.edu.au/events/aemo-quarterly-energy-dynamics-q4-2026",
+      "source": "Melbourne Energy Institute",
+      "jurisdiction": "NEM",
+      "category": "event",
+      "summary": "Online seminar on Wednesday 10 February 2027, 2–3pm AEDT, where AEMO's Kerry Galloway presents the Q4 2026 Quarterly Energy Dynamics findings for the NEM, WEM and gas markets.",
+      "published": "",
+      "deadline": "",
+      "event_date": "2027-02-10",
+      "importance": "low",
+      "topics": [
+        "prices",
+        "generation",
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "events",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "2027-02-10",
+      "actionable": true,
+      "sort_date": "2026-12-20"
+    },
     {
       "id": "245bfbefdd71",
       "title": "EIA Solar Forum",
@@ -745,6 +771,30 @@
       "sort_date": "2026-12-18"
     },
     {
+      "id": "438e864ba257",
+      "title": "Sunda Energy secures Taranaki drilling contract as Matahio deal awaits approval",
+      "url": "https://www.businessdesk.co.nz/news/sunda-energy-secures-taranaki-drilling-contract-as-matahio-deal-awaits-approval/M5QOV3L6HNDDPE3HQFAS65CDBY/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "London-listed Sunda Energy has booked a rig for an exploration well in Taranaki to start in April 2027, while awaiting ministerial consent for its purchase of Matahio Energy NZ, owner of the Cheal and Sidewinder fields.",
+      "published": "2026-12-17",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-17"
+    },
+    {
       "id": "52eae8be6ae3",
       "title": "Electricity Authority reports on non-discrimination obligations",
       "url": "https://www.ea.govt.nz/news/press-release/electricity-authority-reports-on-non-discrimination-obligations/",
@@ -1225,6 +1275,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-17"
+    },
+    {
+      "id": "2627eb9316ba",
+      "title": "Australian Petroleum Statistics – October 2026",
+      "url": "https://www.dcceew.gov.au/about/news/australian-petroleum-statistics-october-2026",
+      "source": "DCCEEW",
+      "jurisdiction": "National",
+      "category": "report",
+      "summary": "Monthly DCCEEW release covering petroleum product sales, stocks, trade, crude oil and condensate production and refinery input and output, with data updated to October 2026.",
+      "published": "2026-12-16",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-16"
     },
     {
       "id": "7b2833e4f93f",
@@ -6158,6 +6233,57 @@
       "sort_date": "2026-12-04"
     },
     {
+      "id": "bd52fd383735",
+      "title": "Electricity prices to rise if barriers to household electrification and renewables growth are not removed",
+      "url": "https://www.aemc.gov.au/news-centre/media-releases/electricity-prices-rise-if-barriers-household-electrification-and-renewables-growth-are-not-removed",
+      "source": "AEMC",
+      "jurisdiction": "NEM",
+      "category": "report",
+      "summary": "AEMC report finds electricity prices can hold steady over the next decade but would rise 20 per cent by 2036 unless renewable generation, storage and transmission are built on time.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "prices",
+        "consumer_energy",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
+    },
+    {
+      "id": "c8a029cf2bd5",
+      "title": "High Court grants AER special leave to appeal Centrepay decision",
+      "url": "https://www.aer.gov.au/news/articles/news-releases/high-court-grants-aer-special-leave-appeal-centrepay-decision",
+      "source": "AER",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "The High Court has granted the AER special leave to appeal the Full Federal Court's 19 August 2026 decision on Centrepay overcharging protections in the National Energy Retail Rules.",
+      "published": "2026-12-03",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "retail",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-03"
+    },
+    {
       "id": "1683e86fcf46",
       "title": "Energy-efficient appliances helping Kiwis save millions as summer sales begin",
       "url": "https://www.eeca.govt.nz/about/news-and-events/news/energy-efficient-appliances-helping-kiwis-save-millions-as-summer-sales-begin/",
@@ -6789,6 +6915,32 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-03"
+    },
+    {
+      "id": "333d0b5d2bda",
+      "title": "CIS Tender 9 – NEM Generation",
+      "url": "https://asl.org.au/tenders/cis-tender-9-nem-generation",
+      "source": "ASL",
+      "jurisdiction": "NEM",
+      "category": "tender",
+      "summary": "Outcomes of CIS Tender 9 announced 2 December 2026: 17 projects providing 5.4 GW of renewable generation, including seven hybrids with 6.5 GWh of storage, subject to contract execution.",
+      "published": "2026-12-02",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "generation",
+        "renewables",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "",
+      "actionable": true,
+      "sort_date": "2026-12-02"
     },
     {
       "id": "de087645bfee",
@@ -7954,32 +8106,6 @@
       "sort_date": "2026-12-01"
     },
     {
-      "id": "a4d3aa56235a",
-      "title": "Consumers more active in energy market but payment difficulties remain",
-      "url": "https://www.aer.gov.au/news/articles/news-releases/consumers-more-active-energy-market-payment-difficulties-remain",
-      "source": "Australian Energy Regulator",
-      "jurisdiction": "NEM",
-      "category": "report",
-      "summary": "The AER has released its Annual retail markets report 2025-26, analysing consumer outcome metrics and data. It finds consumers are more active in the market while payment difficulties persist.",
-      "published": "",
-      "deadline": "",
-      "event_date": "",
-      "importance": "medium",
-      "topics": [
-        "retail",
-        "consumer_energy",
-        "prices"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "federal_policy",
-      "enriched": true,
-      "first_seen": "2026-12-01T15:01:45+08:00",
-      "due": "",
-      "actionable": false,
-      "sort_date": "2026-12-01"
-    },
-    {
       "id": "476cbb94f3b2",
       "title": "Report identifies new approaches to replacing the Market Impact Component of the Service Target Performance Incentive Scheme",
       "url": "https://www.aer.gov.au/news/articles/communications/report-identifies-new-approaches-replacing-market-impact-component-service-target-performance-incentive-scheme",
@@ -8108,6 +8234,31 @@
       "sort_date": "2026-12-01"
     },
     {
+      "id": "2e19a5359102",
+      "title": "CER deregisters auditor for poor performance",
+      "url": "https://cer.gov.au/news-and-media/news/2026/november/cer-deregisters-auditor-poor-performance",
+      "source": "Clean Energy Regulator",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "The Clean Energy Regulator has deregistered a greenhouse and energy auditor after an independent inspection identified poor performance.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "rules",
+        "emissions"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-20T09:59:44+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-30"
+    },
+    {
       "id": "2d6cdd70462b",
       "title": "Receivers to seek buyers for six Far North Solar Farms projects",
       "url": "https://www.businessdesk.co.nz/infrastructure/receivers-to-seek-buyers-for-six-far-north-solar-farms-projects/BE5Y64JVA5FL7I3IW5OZRZHNHA/",
@@ -8206,6 +8357,32 @@
       "first_seen": "2026-12-02T12:44:18+08:00",
       "due": "",
       "actionable": true,
+      "sort_date": "2026-11-30"
+    },
+    {
+      "id": "a4d3aa56235a",
+      "title": "Consumers more active in energy market but payment difficulties remain",
+      "url": "https://www.aer.gov.au/news/articles/news-releases/consumers-more-active-energy-market-payment-difficulties-remain",
+      "source": "Australian Energy Regulator",
+      "jurisdiction": "NEM",
+      "category": "report",
+      "summary": "The AER has released its Annual retail markets report 2025-26, analysing consumer outcome metrics and data. It finds consumers are more active in the market while payment difficulties persist.",
+      "published": "2026-11-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "retail",
+        "consumer_energy",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-01T15:01:45+08:00",
+      "due": "",
+      "actionable": false,
       "sort_date": "2026-11-30"
     },
     {
