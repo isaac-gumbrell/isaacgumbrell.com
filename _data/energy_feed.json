@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:59:44+08:00",
-  "generated_label": "20 Dec 2026, 10:15 AM AWST",
+  "generated_at": "2026-12-20T23:19:00+08:00",
+  "generated_label": "20 Dec 2026, 11:35 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -37,13 +37,68 @@
     "pv magazine Australia"
   ],
   "errors": [
+    "Economic Regulation Authority (WA) (https://www.erawa.com.au/current-consultations): HTTPSConnectionPool(host='www.erawa.com.au', port=443): Max retries exceeded with url: /current-consultations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erawa.com.au', port=443) at 0x7f841becb610>, 'Connection to www.erawa.com.au timed out. (connect timeout=60)'))",
+    "Economic Regulation Authority (WA) (https://www.erawa.com.au/news): HTTPSConnectionPool(host='www.erawa.com.au', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erawa.com.au', port=443) at 0x7f841becbb10>, 'Connection to www.erawa.com.au timed out. (connect timeout=60)'))",
     "AER (https://www.aer.gov.au/news): HTTPSConnectionPool(host='www.aer.gov.au', port=443): Read timed out. (read timeout=60)",
+    "ARENA (https://arena.gov.au/feed/): 403 Client Error: Forbidden for url: https://arena.gov.au/feed/",
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
+    {
+      "id": "04e8b80763eb",
+      "title": "Minerals 260 eyes 20-year PPA with Zenith Energy for 86 pct renewables at Bullabulling gold mine",
+      "url": "https://reneweconomy.com.au/low-cost-and-reliable-gold-company-aims-for-86-pct-renewables-to-power-new-off-grid-mine/",
+      "source": "RenewEconomy",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Minerals 260 is negotiating a 20-year PPA with Zenith Energy for an off-grid wind, solar and battery hybrid plant at its Bullabulling gold project near Kalgoorlie. An early works agreement is signed; stage 1 targets 59 per cent renewables, rising to 86 per cent with wind.",
+      "published": "2026-12-20",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-20T23:19:00+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-20"
+    },
+    {
+      "id": "d45f07a2c8a2",
+      "title": "Coal country battery project gets approval for tweaks to storage capacity and network connection",
+      "url": "https://reneweconomy.com.au/big-battery-project-gets-approval-for-tweaks-to-storage-capacity-and-network-connection/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "North Harbour Clean Energy's Upper Hunter battery in NSW has federal EPBC approval to lift installed storage capacity from 800 MWh to 920 MWh and to add a transmission corridor option. The project remains 400 MW.",
+      "published": "2026-12-20",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "storage",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-20T23:19:00+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-20"
+    },
     {
       "id": "8fa6598da0c2",
       "title": "AEMO Quarterly Energy Dynamics: Q4 2026",
@@ -2280,6 +2335,32 @@
       "due": "2027-02-26",
       "actionable": true,
       "sort_date": "2026-12-15"
+    },
+    {
+      "id": "0552278cc797",
+      "title": "DEC-64 Supply of Power Distribution Centres (Turner River Solar Hub - TRSH)",
+      "url": "https://tendor.ai/tenders/icn_wp_166892--dec-64-supply-of-power-distribution-centres-turner-river-solar-hub-trsh",
+      "source": "Pilbara Energy Company (Fortescue)",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Pilbara Energy Company is seeking suppliers for the design, fabrication and delivery of 113 skid-mounted power distribution centres for Fortescue's Turner River Solar Hub DC-coupled battery project in the Pilbara. Closes 29 December 2026.",
+      "published": "2026-12-14",
+      "deadline": "2026-12-29",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "storage",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-20T23:19:00+08:00",
+      "due": "2026-12-29",
+      "actionable": true,
+      "sort_date": "2026-12-14"
     },
     {
       "id": "5c9fa7520121",
@@ -8794,32 +8875,6 @@
       "sort_date": "2026-11-29"
     },
     {
-      "id": "9bd1656ade6e",
-      "title": "More clean, reliable energy for Australia's electricity grid",
-      "url": "https://minister.dcceew.gov.au/wilson/media-releases/more-clean-reliable-energy-australias-electricity-grid",
-      "source": "DCCEEW (Minister for Climate Change and Energy)",
-      "jurisdiction": "NEM",
-      "category": "political",
-      "summary": "Bids opened for up to 5 GW of new renewable generation under CIS Tender 12, covering all NEM regions except NSW. Proponents must start the Developer Rating Scheme and a First Nations Set Aside applies; bids close 5 February 2027.",
-      "published": "",
-      "deadline": "2027-02-05",
-      "event_date": "",
-      "importance": "high",
-      "topics": [
-        "generation",
-        "renewables",
-        "rules"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "federal_policy",
-      "enriched": true,
-      "first_seen": "2026-11-29T21:32:16+08:00",
-      "due": "2027-02-05",
-      "actionable": true,
-      "sort_date": "2026-11-29"
-    },
-    {
       "id": "49738f589609",
       "title": "Tony Chappel appointed new Clean Energy Regulator Chair and CEO",
       "url": "https://minister.dcceew.gov.au/bowen/media-releases/tony-chappel-appointed-new-clean-energy-regulator-chair-and-ceo",
@@ -8919,6 +8974,32 @@
       "first_seen": "2026-11-30T11:32:34+08:00",
       "due": "",
       "actionable": false,
+      "sort_date": "2026-11-27"
+    },
+    {
+      "id": "9bd1656ade6e",
+      "title": "More clean, reliable energy for Australia's electricity grid",
+      "url": "https://minister.dcceew.gov.au/wilson/media-releases/more-clean-reliable-energy-australias-electricity-grid",
+      "source": "DCCEEW (Minister for Climate Change and Energy)",
+      "jurisdiction": "NEM",
+      "category": "political",
+      "summary": "Bids opened for up to 5 GW of new renewable generation under CIS Tender 12, covering all NEM regions except NSW. Proponents must start the Developer Rating Scheme and a First Nations Set Aside applies; bids close 5 February 2027.",
+      "published": "2026-11-27",
+      "deadline": "2027-02-05",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "generation",
+        "renewables",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-11-29T21:32:16+08:00",
+      "due": "2027-02-05",
+      "actionable": true,
       "sort_date": "2026-11-27"
     },
     {
@@ -11141,30 +11222,6 @@
       "first_seen": "2026-11-21T04:31:03+08:00",
       "due": "",
       "actionable": false,
-      "sort_date": "2026-11-21"
-    },
-    {
-      "id": "83f2751437a0",
-      "title": "Low Emissions Heavy Vehicle Fund",
-      "url": "https://www.gets.govt.nz/EECA/ExternalTenderDetails.htm?id=29898765",
-      "source": "EECA (via GETS)",
-      "jurisdiction": "NZ",
-      "category": "tender",
-      "summary": "EECA invites vehicle suppliers and converters to register as programme suppliers for the $27.75 million Low Emissions Heavy Vehicle Fund, which provides grants for whitelisted low-emission heavy vehicles. Registrations close 30 May 2028.",
-      "published": "",
-      "deadline": "2028-05-30",
-      "event_date": "",
-      "importance": "low",
-      "topics": [
-        "emissions"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "nz_opportunities",
-      "enriched": true,
-      "first_seen": "2026-11-21T04:31:03+08:00",
-      "due": "2028-05-30",
-      "actionable": true,
       "sort_date": "2026-11-21"
     },
     {
@@ -18798,6 +18855,30 @@
       "due": "2027-03-02",
       "actionable": true,
       "sort_date": "2024-10-18"
+    },
+    {
+      "id": "83f2751437a0",
+      "title": "Low Emissions Heavy Vehicle Fund",
+      "url": "https://www.gets.govt.nz/EECA/ExternalTenderDetails.htm?id=29898765",
+      "source": "EECA (via GETS)",
+      "jurisdiction": "NZ",
+      "category": "tender",
+      "summary": "EECA invites vehicle suppliers and converters to register as programme suppliers for the $27.75 million Low Emissions Heavy Vehicle Fund, which provides grants for whitelisted low-emission heavy vehicles. Registrations close 30 May 2028.",
+      "published": "2024-08-01",
+      "deadline": "2028-05-30",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "emissions"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_opportunities",
+      "enriched": true,
+      "first_seen": "2026-11-21T04:31:03+08:00",
+      "due": "2028-05-30",
+      "actionable": true,
+      "sort_date": "2024-08-01"
     }
   ]
 }
