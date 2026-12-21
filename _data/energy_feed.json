@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T13:53:16+08:00",
-  "generated_label": "21 Dec 2026, 2:04 PM AWST",
+  "generated_at": "2026-12-22T07:06:51+08:00",
+  "generated_label": "22 Dec 2026, 7:21 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -37,13 +37,69 @@
     "pv magazine Australia"
   ],
   "errors": [
+    "Economic Regulation Authority (WA) (https://www.erawa.com.au/current-consultations): HTTPSConnectionPool(host='www.erawa.com.au', port=443): Max retries exceeded with url: /current-consultations (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erawa.com.au', port=443) at 0x7f3ad0d0f750>, 'Connection to www.erawa.com.au timed out. (connect timeout=60)'))",
+    "Economic Regulation Authority (WA) (https://www.erawa.com.au/news): HTTPSConnectionPool(host='www.erawa.com.au', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.erawa.com.au', port=443) at 0x7f3ad0d0fc50>, 'Connection to www.erawa.com.au timed out. (connect timeout=60)'))",
     "AER (https://www.aer.gov.au/news): HTTPSConnectionPool(host='www.aer.gov.au', port=443): Read timed out. (read timeout=60)",
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
+    {
+      "id": "b0d371384a77",
+      "title": "AEMC Statement of Intent 2026-27",
+      "url": "https://www.aemc.gov.au/news-centre/corporate-publications/aemc-statement-intent-2026-27",
+      "source": "AEMC",
+      "jurisdiction": "NEM",
+      "category": "report",
+      "summary": "The AEMC's fourth Statement of Intent responds to Energy Ministers' Statement of Expectations and sets 2026-27 priorities: consumers and CER, gas transition, future market design and network regulation. It targets at least 25 rule changes and five reviews.",
+      "published": "2026-12-21",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "rules",
+        "consumer_energy",
+        "gas",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-22T07:06:51+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-21"
+    },
+    {
+      "id": "1eeac550280a",
+      "title": "Solar and Battery Installation Partnership",
+      "url": "https://www.gets.govt.nz/TCC/ExternalTenderDetails.htm?id=35942246",
+      "source": "GETS / Tauranga City Council",
+      "jurisdiction": "NZ",
+      "category": "tender",
+      "summary": "Tauranga City Council is seeking a delivery partner via registration of interest to install solar panels and batteries across multiple community facilities over three years, including supply, installation, network approvals and maintenance. ROIs close 20 January 2027.",
+      "published": "2026-12-21",
+      "deadline": "2027-01-20",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "generation",
+        "consumer_energy",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_opportunities",
+      "enriched": true,
+      "first_seen": "2026-12-22T07:06:51+08:00",
+      "due": "2027-01-20",
+      "actionable": true,
+      "sort_date": "2026-12-21"
+    },
     {
       "id": "75ae4a3b61b2",
       "title": "Pilbara Networks Rules Exposure Draft (Tranche Zero)",
@@ -1120,6 +1176,58 @@
       "due": "2027-01-11",
       "actionable": true,
       "sort_date": "2026-12-18"
+    },
+    {
+      "id": "e7ae2a153639",
+      "title": "Consultation on Gas Industry Co FY2028 Work Programme and Levy",
+      "url": "https://www.gasindustry.co.nz/assets/CoverDocument/Consultation-on-Gas-Industry-Co-FY2028-Work-Programme-and-Levy.pdf",
+      "source": "Gas Industry Co",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Gas Industry Co proposes a FY2028 levy funding requirement of $3,033,753, with levy rates rising to $5.47 per ICP (retail) and 1.8798c/GJ (wholesale). Submissions close 9 February 2027.",
+      "published": "2026-12-17",
+      "deadline": "2027-02-09",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "rules",
+        "retail"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-22T07:06:51+08:00",
+      "due": "2027-02-09",
+      "actionable": true,
+      "sort_date": "2026-12-17"
+    },
+    {
+      "id": "2dccf5d61fa9",
+      "title": "Gas Consumer Care Guidelines – update to align with electricity Consumer Care Code changes",
+      "url": "https://www.gasindustry.co.nz/assets/CoverDocument/Gas-Consumer-Care-Guidelines-Consultation.pdf",
+      "source": "Gas Industry Co",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Gas Industry Co seeks feedback on finalising updated Gas Consumer Care Guidelines and on extending the Electricity Authority's 2026 billing Code changes to gas retailers. Submissions close 12 February 2027.",
+      "published": "2026-12-17",
+      "deadline": "2027-02-12",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "retail",
+        "rules"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-22T07:06:51+08:00",
+      "due": "2027-02-12",
+      "actionable": true,
+      "sort_date": "2026-12-17"
     },
     {
       "id": "438e864ba257",
@@ -5398,6 +5506,32 @@
       "sort_date": "2026-12-08"
     },
     {
+      "id": "d84278039ffe",
+      "title": "2027 Demand-side Statement of Opportunities Consultation",
+      "url": "https://www.aemo.com.au/consultations/current-and-closed-consultations/2027-demand-side-statement-of-opportunities-consultation",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
+      "category": "consultation",
+      "summary": "AEMO is seeking feedback on its first Draft Demand-side Statement of Opportunities, covering opportunities for households, businesses and industry as electricity use changes. Submissions close 4 February 2027.",
+      "published": "2026-12-08",
+      "deadline": "2027-02-04",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "reliability",
+        "networks"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-07T23:44:24+08:00",
+      "due": "2027-02-04",
+      "actionable": true,
+      "sort_date": "2026-12-08"
+    },
+    {
       "id": "780cfbb11ec0",
       "title": "Transpower warns electricity sector 'less resilient' if lake limits eased",
       "url": "https://www.businessdesk.co.nz/energy/transpower-warns-electricity-sector-less-resilient-if-lake-limits-eased/JTHVPOFYVFIBXBXCANUMKVS6PA/",
@@ -5648,32 +5782,6 @@
       "first_seen": "2026-12-08T13:10:20+08:00",
       "due": "",
       "actionable": false,
-      "sort_date": "2026-12-07"
-    },
-    {
-      "id": "d84278039ffe",
-      "title": "2027 Demand-side Statement of Opportunities Consultation",
-      "url": "https://www.aemo.com.au/consultations/current-and-closed-consultations/2027-demand-side-statement-of-opportunities-consultation",
-      "source": "AEMO",
-      "jurisdiction": "NEM",
-      "category": "consultation",
-      "summary": "AEMO is seeking feedback on its first Draft Demand-side Statement of Opportunities, covering opportunities for households, businesses and industry as electricity use changes. Submissions close 4 February 2027.",
-      "published": "",
-      "deadline": "2027-02-04",
-      "event_date": "",
-      "importance": "medium",
-      "topics": [
-        "consumer_energy",
-        "reliability",
-        "networks"
-      ],
-      "submission_required": true,
-      "updated": "",
-      "origin": "source",
-      "enriched": true,
-      "first_seen": "2026-12-07T23:44:24+08:00",
-      "due": "2027-02-04",
-      "actionable": true,
       "sort_date": "2026-12-07"
     },
     {
@@ -13931,6 +14039,31 @@
       "due": "2026-11-16",
       "actionable": true,
       "sort_date": "2026-11-14"
+    },
+    {
+      "id": "3870e62737d2",
+      "title": "Smart Installer Roadshow 2027 – March dates",
+      "url": "https://www.smartenergy.org.au/events",
+      "source": "Smart Energy Council",
+      "jurisdiction": "NEM",
+      "category": "event",
+      "summary": "Smart Energy Council roadshow for solar and storage installers, with March 2027 stops in Melbourne (9 March), Albury-Wodonga (11), Newcastle (16) and Brisbane (18). Further rounds run in July and November 2027, including Perth on 2 November.",
+      "published": "2026-11-13",
+      "deadline": "",
+      "event_date": "2027-03-09",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "events",
+      "enriched": true,
+      "first_seen": "2026-12-22T07:06:51+08:00",
+      "due": "2027-03-09",
+      "actionable": true,
+      "sort_date": "2026-11-13"
     },
     {
       "id": "96a89ac7b2a8",
