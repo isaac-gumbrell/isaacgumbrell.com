@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:46:40+08:00",
-  "generated_label": "22 Dec 2026, 7:59 PM AWST",
+  "generated_at": "2026-12-23T08:34:18+08:00",
+  "generated_label": "23 Dec 2026, 8:46 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -44,6 +44,106 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "e6b1336f95d6",
+      "title": "Massive $2 billion wind and battery project secures state and federal approvals in less than 9 months",
+      "url": "https://reneweconomy.com.au/massive-2-billion-wind-and-battery-project-secures-state-and-federal-approvals-in-less-than-4-months/",
+      "source": "RenewEconomy",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Lacour Energy's $2 billion West Arthur project, a 500 MW wind farm plus 500 MW/4,000 MWh battery west of Collie, has received all three primary state and federal approvals. The developer targets a final investment decision by mid-2027 and first power in 2029.",
+      "published": "2026-12-23",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "generation",
+        "storage",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-23"
+    },
+    {
+      "id": "80094b3ee85b",
+      "title": "Ampol gets green light for $225 million Evie Networks acquisition",
+      "url": "https://www.pv-magazine-australia.com/2026/12/23/ampol-gets-green-light-for-225-million-evie-networks-acquisition/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "The ACCC has cleared Ampol's $225 million acquisition of EV charging operator Evie Networks, announced in October 2026, adding about 1,030 charging bays to AmpCharge for roughly 1,425 bays nationally. Completion is expected at the end of January 2027.",
+      "published": "2026-12-23",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-23"
+    },
+    {
+      "id": "022311857965",
+      "title": "Australia's APA, AGL ink 5-year east coast gas deal",
+      "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2920118-australia-s-apa-agl-ink-5-year-east-coast-gas-deal",
+      "source": "Argus Media",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "APA Group has signed a five-year take-or-pay gas transportation agreement with AGL Energy across its east coast gas grid, effective when existing arrangements expire on 1 January 2028. The deal covers the South West Queensland and Moomba-Sydney pipelines plus the planned $700 million Bulloo Interlink pipeline.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
+    },
+    {
+      "id": "ed319d4c10c3",
+      "title": "Hydro Tasmania completes major Lemonthyme Power Station upgrade",
+      "url": "https://www.pv-magazine-australia.com/press-releases/hydro-tasmania-completes-major-lemonthyme-power-station-upgrade/",
+      "source": "pv magazine Australia (Hydro Tasmania)",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Hydro Tasmania has completed a $66.5 million refurbishment of the Lemonthyme Power Station, extending the operating life of the Mersey-Forth hydro asset by an estimated 30 years.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "generation",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
+    },
     {
       "id": "66919fd90a53",
       "title": "AEPC_2026_19 Identification of Affected Dispatch Intervals",
@@ -247,6 +347,32 @@
       "due": "2027-02-09",
       "actionable": true,
       "sort_date": "2026-12-22"
+    },
+    {
+      "id": "232b69d9d917",
+      "title": "IPC provides tick of approval for solar and storage project",
+      "url": "https://www.pv-magazine-australia.com/2026/12/21/ipc-provides-tick-of-approval-for-solar-and-storage-project/",
+      "source": "pv magazine Australia",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "The NSW Independent Planning Commission has approved Metis Energy's Bendemeer Solar Farm near Tamworth: 200 MW of solar with a 150 MW, two-hour battery, after more than 100 objections. The project forms part of the $1.2 billion Bendemeer Renewable Energy Hub and holds a CIS Tender 4 underwriting agreement.",
+      "published": "2026-12-21",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "storage",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-21"
     },
     {
       "id": "b0d371384a77",
@@ -702,6 +828,31 @@
       "due": "2027-03-04",
       "actionable": true,
       "sort_date": "2026-12-19"
+    },
+    {
+      "id": "0dcd23309ae1",
+      "title": "Western Power Clean Energy Link North appeals update",
+      "url": "https://www.wa.gov.au/government/announcements/western-power-clean-energy-link-north-appeals-update",
+      "source": "Government of Western Australia",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Appeals have been lodged with the Office of the Appeals Convenor against a native vegetation clearing permit for Western Power's Wangara to Neerabup transmission line, part of the Clean Energy Link North project.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
     },
     {
       "id": "87b9add6680e",
@@ -5299,6 +5450,31 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-12-09"
+    },
+    {
+      "id": "bafaedaa35ee",
+      "title": "Cross-Auckland transmission capacity project – longlist consultation",
+      "url": "https://www.transpower.co.nz/projects/cross-auckland-transmission-capacity-project/cross-auckland-transmission-capacity-project",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Transpower is consulting on a longlist of options to supply future electricity demand in north Auckland and Northland, including new transmission, upgrades and non-transmission solutions. Feedback is due by 19 February 2027 ahead of a Major Capex Proposal to the Commerce Commission.",
+      "published": "2026-12-08",
+      "deadline": "2027-02-19",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-23T08:34:18+08:00",
+      "due": "2027-02-19",
+      "actionable": true,
+      "sort_date": "2026-12-08"
     },
     {
       "id": "3d2fda715441",
