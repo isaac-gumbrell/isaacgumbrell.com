@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T23:52:50+08:00",
-  "generated_label": "24 Dec 2026, 12:05 AM AWST",
+  "generated_at": "2026-12-24T18:40:08+08:00",
+  "generated_label": "24 Dec 2026, 6:51 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -41,10 +41,36 @@
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
+    "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
     "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
+    {
+      "id": "af693e0f3d53",
+      "title": "Australia's biggest coal generator finally gets serious about big wind, with $5 billion finance deal",
+      "url": "https://reneweconomy.com.au/australias-biggest-coal-generator-finally-gets-serious-about-big-wind-with-5-billion-finance-deal/",
+      "source": "RenewEconomy",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "AGL, Australia's largest coal generator, has established a new investment platform to fund $5 billion of investment across three major new wind projects.",
+      "published": "2026-12-24",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-24T18:40:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-24"
+    },
     {
       "id": "e00bf7ec51c1",
       "title": "Transparency of prices and available supply",
@@ -422,6 +448,56 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-23"
+    },
+    {
+      "id": "3b2bfc78fb88",
+      "title": "Notice - Synergy - 2026 performance audit",
+      "url": "https://www.erawa.com.au/regulatory-notices",
+      "source": "Economic Regulation Authority",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Western Australia's Economic Regulation Authority has published notice of its 2026 performance audit of Synergy, following the separate 2026 performance audit notice for Western Power.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "retail",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-24T18:40:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
+    },
+    {
+      "id": "acc5531e0055",
+      "title": "News Bulletin 22 December 2026",
+      "url": "https://www.gasindustry.co.nz/about-us/news-and-publications/news/news-bulletin-22-december-2026/",
+      "source": "Gas Industry Co",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Gas Industry Co's bulletin sets out the backup process for Outage Disclosure Obligations and the gas sector's non-business days for 2027.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-24T18:40:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
     },
     {
       "id": "3de11c815f96",
@@ -1932,6 +2008,33 @@
       "due": "2027-01-11",
       "actionable": true,
       "sort_date": "2026-12-18"
+    },
+    {
+      "id": "234313acd8b3",
+      "title": "Market Visibility Framework (MVF) consultation – Final Report",
+      "url": "https://www.aemo.com.au/consultations/current-and-closed-consultations/market-visibility-framework-consultation",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
+      "category": "rule_change",
+      "summary": "AEMO's Market Visibility Framework final report recommends requiring material unscheduled price-responsive resources, such as consumer energy and aggregated storage, to be visible and participate in dispatch. Energy ministers deferred a decision on the implementation pathway to February 2027.",
+      "published": "2026-12-17",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "rules",
+        "consumer_energy",
+        "storage",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "aemo",
+      "enriched": true,
+      "first_seen": "2026-12-24T18:40:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-17"
     },
     {
       "id": "e7ae2a153639",
