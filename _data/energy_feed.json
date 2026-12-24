@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:40:08+08:00",
-  "generated_label": "24 Dec 2026, 6:51 PM AWST",
+  "generated_at": "2026-12-25T07:04:41+08:00",
+  "generated_label": "25 Dec 2026, 7:26 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -42,10 +42,59 @@
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
-    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "68bc384189b1",
+      "title": "2026 System Security Forecast",
+      "url": "https://www.transpower.co.nz/system-operator/planning-future/system-security-forecast",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower's 2026 System Security Forecast major update, published in December, covers the N-1 voltage study, system strength and inertia analysis, and grid configuration assumptions for the coming years.",
+      "published": "",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-25"
+    },
+    {
+      "id": "c5e223953063",
+      "title": "Strengthening the network against pole top fires",
+      "url": "https://www.westernpower.com.au/news/strengthening-the-network-against-pole-top-fires/",
+      "source": "Western Power",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Western Power says its pole top fire program is on track to treat or replace insulators at more than 100,000 locations by mid-2027. A silicone treatment trial is expanding to about 250 poles in the City of Stirling.",
+      "published": "2026-12-24",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-24"
+    },
     {
       "id": "af693e0f3d53",
       "title": "Australia's biggest coal generator finally gets serious about big wind, with $5 billion finance deal",
@@ -70,6 +119,57 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-24"
+    },
+    {
+      "id": "50fe55749777",
+      "title": "Transpower explains how it will lay new Cook Strait electricity cables",
+      "url": "https://www.businessdesk.co.nz/infrastructure/transpower-explains-how-it-will-lay-new-cook-strait-electricity-cables/ANOKOBWJMRCVTDM4P2ONHY3TL4/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Transpower's fast-track consent application details a fourth Cook Strait HVDC cable in 2031, lifting capacity from 1,200MW to 1,400MW with new terminal stations, and cites up to $6 billion in network benefits.",
+      "published": "2026-12-23",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-23"
+    },
+    {
+      "id": "36c36bafbc04",
+      "title": "AER consults on Transgrid's Hunter Transmission Project hybrid revenue proposal",
+      "url": "https://www.aer.gov.au/news/articles/communications/aer-consults-transgrids-hunter-transmission-project-hybrid-revenue-proposal",
+      "source": "AER",
+      "jurisdiction": "NEM",
+      "category": "consultation",
+      "summary": "AER seeks submissions on Transgrid's 2027–32 hybrid revenue proposal for the Hunter Transmission Project, with $3,338 million capex and $1,114.7 million to be recovered from consumers. Submissions close 5 February 2027.",
+      "published": "2026-12-23",
+      "deadline": "2027-02-05",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "prices",
+        "rules"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "2027-02-05",
+      "actionable": true,
+      "sort_date": "2026-12-23"
     },
     {
       "id": "e00bf7ec51c1",
@@ -448,6 +548,56 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-23"
+    },
+    {
+      "id": "ccd1f970130d",
+      "title": "AER sets scope for 2029–34 electricity network review",
+      "url": "https://www.aer.gov.au/news/articles/communications/aer-sets-scope-2029-34-electricity-network-review",
+      "source": "AER",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "AER has decided the scope of 2029–34 Framework and Approach reviews for Ausgrid, Endeavour, Essential Energy, Evoenergy, Power and Water and TasNetworks, covering service classification, control mechanisms and demand management incentives, with feedback sought from March 2027.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks",
+        "rules",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
+    },
+    {
+      "id": "c3175d327560",
+      "title": "Energy Security Outlook – December 2026",
+      "url": "https://www.transpower.co.nz/system-operator/notices-and-reporting/market-operations-weekly-report/energy-security-outlook",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower's December 2026 Energy Security Outlook shows a healthy position into the first half of 2027, with no simulated storage trajectories crossing the national or South Island risk curves before then. National controlled hydro storage was 149% of the historic mean as at 17 December.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
     },
     {
       "id": "3b2bfc78fb88",
@@ -1260,6 +1410,130 @@
       "sort_date": "2026-12-19"
     },
     {
+      "id": "53382c47b301",
+      "title": "AER releases final decision on rate of return for regulated energy networks",
+      "url": "https://www.aer.gov.au/news/articles/news-releases/aer-releases-final-decision-rate-return-regulated-energy-networks-0",
+      "source": "Australian Energy Regulator",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "The AER has released a final decision instrument setting how the allowed rate of return on capital invested in regulated electricity and gas networks will be determined over the next four years.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "networks",
+        "rules",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
+    },
+    {
+      "id": "a5d41662f2c7",
+      "title": "Publication of Gas Market Monitoring Information Order (MMIO-GAS-2026-01)",
+      "url": "https://www.aer.gov.au/news/articles/communications/publication-gas-market-monitoring-information-order-mmio-gas-2026-01",
+      "source": "AER",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "AER has made and published the final Gas Market Monitoring Information Order MMIO-GAS-2026-01, requiring gas service providers to supply it with copies of contracts and counterparty names for published prices. Initial submissions are due 31 March 2027.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
+    },
+    {
+      "id": "86bdcc747be2",
+      "title": "AER publishes first price-responsive report",
+      "url": "https://www.aer.gov.au/news/articles/communications/aer-publishes-first-price-responsive-report",
+      "source": "AER",
+      "jurisdiction": "NEM",
+      "category": "report",
+      "summary": "AER's first price-responsive report, covering January to June 2026, sets a baseline for monitoring unscheduled price-responsive resources such as batteries and EVs; estimated effects on spot prices and payments were below 0.1% of NEM revenue.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "prices",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
+    },
+    {
+      "id": "b658c404864e",
+      "title": "Emergency Reserve – Forecast Assessment 2027",
+      "url": "https://static.transpower.co.nz/public/bulk-upload/documents/Emergency%20Reserve%20-%20Forecast%20Assessment%202027.pdf",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower System Operator's forecast assessment of emergency reserve for 2027, published 18 December 2026, sets out the reserve resources available to cover dry-year and contingency risk.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
+    },
+    {
+      "id": "9edd15cecf6d",
+      "title": "Queenstown and Upper Clutha 2050 – Energy and Peak Demand Forecasts (December 2026)",
+      "url": "https://static.transpower.co.nz/public/2026-12/Queenstown-UpperClutha-DemandForecast_December%202026.pdf",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower published December 2026 energy and peak demand forecasts for Queenstown and the Upper Clutha to 2050, supporting regional network planning.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
+    },
+    {
       "id": "9a9fe564579c",
       "title": "EDF submits Bunbury offshore wind management plan to OIR",
       "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4541026/edf-submits-bunbury-offshore-wind-management-plan-oir",
@@ -2008,6 +2282,30 @@
       "due": "2027-01-11",
       "actionable": true,
       "sort_date": "2026-12-18"
+    },
+    {
+      "id": "80711c24a305",
+      "title": "Southland Security of Supply Analysis",
+      "url": "https://static.transpower.co.nz/public/bulk-upload/documents/Southland%20Security%20of%20Supply%20Analysis.pdf",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower System Operator published a Southland security of supply analysis on 17 December 2026, examining supply and demand balance for the lower South Island.",
+      "published": "2026-12-17",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-17"
     },
     {
       "id": "234313acd8b3",
@@ -3200,6 +3498,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-16"
+    },
+    {
+      "id": "27698a2ea949",
+      "title": "Joint media release: Statement on the 2026 State of the Climate Report",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-statement-2026-state-climate-report",
+      "source": "Minister for Climate Change and Energy",
+      "jurisdiction": "National",
+      "category": "report",
+      "summary": "The 2026 State of the Climate Report was released by CSIRO and the Bureau of Meteorology, with ministers citing risks to Australian communities, the environment and the economy.",
+      "published": "2026-12-15",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "emissions"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-15"
     },
     {
       "id": "eaaf42441ea9",
@@ -4518,6 +4840,31 @@
       "sort_date": "2026-12-12"
     },
     {
+      "id": "9dfa152569e5",
+      "title": "Electricity Authority clears new Contact smelter contract",
+      "url": "https://www.ea.govt.nz/news/press-release/electricity-authority-clears-new-contact-smelter-contract/",
+      "source": "Electricity Authority",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Electricity Authority has cleared an electricity supply contract between Contact Energy and New Zealand's Aluminium Smelter, removing a regulatory hurdle for the smelter's electricity supply arrangement.",
+      "published": "2026-12-11",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "prices",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-11"
+    },
+    {
       "id": "05bb444c3373",
       "title": "Snowy CEO says new $7bn Commonwealth injection may not be enough",
       "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540735/snowy-ceo-usd7bn-commonwealth-injection",
@@ -4972,6 +5319,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-11"
+    },
+    {
+      "id": "f591ce800019",
+      "title": "Western Australia's first Renewable Energy Planning Code and supporting Guidelines has been released",
+      "url": "https://www.wa.gov.au/government/announcements/western-australias-first-renewable-energy-planning-code-and-supporting-guidelines-has-been-released",
+      "source": "Government of Western Australia",
+      "jurisdiction": "WA",
+      "category": "political",
+      "summary": "WA has released its first Renewable Energy Planning Code and guidelines, creating a state-wide framework for assessing proposed onshore wind farms. Guidance for solar farms and battery facilities is expected to start in 2027.",
+      "published": "2026-12-10",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-25T07:04:41+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-10"
     },
     {
       "id": "9e35ae759980",
