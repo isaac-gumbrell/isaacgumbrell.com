@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T07:04:41+08:00",
-  "generated_label": "25 Dec 2026, 7:26 AM AWST",
+  "generated_at": "2026-12-25T18:48:26+08:00",
+  "generated_label": "25 Dec 2026, 7:01 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -45,6 +45,31 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "48623c845b2c",
+      "title": "Kalgoorlie-Boulder hit with miserable power outage in 38C Christmas heat as 16,000 affected",
+      "url": "https://www.perthnow.com.au/wa/kalgoorlie-boulder-hit-with-miserable-power-outage-in-38c-christmas-heat-as-16000-affected-c-23341065",
+      "source": "PerthNow",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "About 16,000 homes across Kalgoorlie, South Boulder, Southern Cross and Coolgardie lost power on Christmas afternoon in 38C heat, with restoration estimated for 8pm to 10pm. Bushfires were burning in the region.",
+      "published": "2026-12-25",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-25T18:48:26+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-25"
+    },
     {
       "id": "68bc384189b1",
       "title": "2026 System Security Forecast",
@@ -2137,30 +2162,6 @@
       "sort_date": "2026-12-18"
     },
     {
-      "id": "6336fc82bcf8",
-      "title": "Transmission Substation Maintenance and Minor Civil Works Panel",
-      "url": "https://www.australiantenders.com.au/tenders/634323/transmission-substation-maintenance-and-minor-civil-works-panel",
-      "source": "Horizon Power",
-      "jurisdiction": "WA",
-      "category": "tender",
-      "summary": "Horizon Power is establishing a panel covering planned preventative, predictive, condition-based and corrective maintenance of transmission substations, plus unplanned and emergency response, across its Pilbara, Kimberley, Gascoyne and Goldfields-Esperance networks. Submissions close 13 January 2027.",
-      "published": "",
-      "deadline": "2027-01-13",
-      "event_date": "",
-      "importance": "medium",
-      "topics": [
-        "networks"
-      ],
-      "submission_required": false,
-      "updated": "",
-      "origin": "tenders",
-      "enriched": true,
-      "first_seen": "2026-12-18T00:42:16+08:00",
-      "due": "2027-01-13",
-      "actionable": true,
-      "sort_date": "2026-12-18"
-    },
-    {
       "id": "8314ba7d5dcb",
       "title": "AER revokes and substitutes five transmission determinations",
       "url": "https://www.aer.gov.au/news/articles/communications/aer-revokes-and-substitutes-five-transmission-determinations",
@@ -3598,6 +3599,30 @@
       "sort_date": "2026-12-15"
     },
     {
+      "id": "6336fc82bcf8",
+      "title": "Transmission Substation Maintenance and Minor Civil Works Panel",
+      "url": "https://www.australiantenders.com.au/tenders/634323/transmission-substation-maintenance-and-minor-civil-works-panel",
+      "source": "Horizon Power",
+      "jurisdiction": "WA",
+      "category": "tender",
+      "summary": "Horizon Power is establishing a panel covering planned preventative, predictive, condition-based and corrective maintenance of transmission substations, plus unplanned and emergency response, across its Pilbara, Kimberley, Gascoyne and Goldfields-Esperance networks. Submissions close 13 January 2027.",
+      "published": "2026-12-15",
+      "deadline": "2027-01-13",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-18T00:42:16+08:00",
+      "due": "2027-01-13",
+      "actionable": true,
+      "sort_date": "2026-12-15"
+    },
+    {
       "id": "01aa30343f60",
       "title": "Easier EV charging for apartment residents as rollout passes 1,000",
       "url": "https://minister.dcceew.gov.au/bowen/media-releases/easier-ev-charging-apartment-residents-rollout-passes-1000",
@@ -4838,6 +4863,32 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-12"
+    },
+    {
+      "id": "c0fee2ad56b7",
+      "title": "Sustainable changes to provide ongoing support for Labor's successful Cheaper Home Batteries",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/sustainable-changes-provide-ongoing-support-labors-successful-cheaper-home-batteries",
+      "source": "DCCEEW (Minister for Climate Change and Energy)",
+      "jurisdiction": "National",
+      "category": "political",
+      "summary": "The Australian Government will cut the Cheaper Home Batteries discount for 14–28 kWh capacity from 60% to 30% from 1 March 2027, cap the discount at the first 25 kWh from 1 April 2027 and close the program on 1 January 2030. It claims $3.2 billion in budget savings.",
+      "published": "2026-12-11",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "consumer_energy",
+        "prices",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-25T18:48:26+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-11"
     },
     {
       "id": "9dfa152569e5",
@@ -10710,6 +10761,32 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-11-29"
+    },
+    {
+      "id": "5388b71e5fff",
+      "title": "2027 Reserve Capacity Cycle timetable",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/wholesale-electricity-market-wem/wa-reserve-capacity-mechanism/reserve-capacity-timetable",
+      "source": "AEMO",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "AEMO published the 2027 Reserve Capacity Cycle timetable under the ESM Rules, setting milestones for proponents seeking Reserve Capacity in the 2029-30 Capacity Year, including expressions of interest and Certified Reserve Capacity applications.",
+      "published": "2026-11-27",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "rules",
+        "generation",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "aemo",
+      "enriched": true,
+      "first_seen": "2026-12-25T18:48:26+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-11-27"
     },
     {
       "id": "03ee47e30a71",
