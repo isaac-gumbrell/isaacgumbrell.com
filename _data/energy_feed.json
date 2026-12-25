@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T18:48:26+08:00",
-  "generated_label": "25 Dec 2026, 7:01 PM AWST",
+  "generated_at": "2026-12-26T07:03:51+08:00",
+  "generated_label": "26 Dec 2026, 7:17 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -37,12 +37,16 @@
     "pv magazine Australia"
   ],
   "errors": [
+    "AEMO (https://www.aemo.com.au/newsroom/media-release): 403 Client Error: None for url: https://www.aemo.com.au/newsroom/media-release",
+    "AEMO Services (ASL) (https://asl.org.au/news): 403 Client Error: None for url: https://asl.org.au/news",
+    "AEMO Services (ASL) (https://asl.org.au/tenders): 403 Client Error: None for url: https://asl.org.au/tenders",
     "AER (https://www.aer.gov.au/news): HTTPSConnectionPool(host='www.aer.gov.au', port=443): Read timed out. (read timeout=60)",
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
     {
@@ -144,6 +148,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-24"
+    },
+    {
+      "id": "e3b37ec0b257",
+      "title": "Six offers received for Pilot-Triangle Energy's Cliff Head assets",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4541164/offers-received-cliff-head-assets",
+      "source": "Energy News Bulletin",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Six offers have been received for Pilot-Triangle Energy's Cliff Head assets, with the court granting administrators more time for talks with government stakeholders.",
+      "published": "2026-12-23",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-26T07:03:51+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-23"
     },
     {
       "id": "50fe55749777",
@@ -9519,6 +9547,31 @@
       "sort_date": "2026-12-02"
     },
     {
+      "id": "a13e73709269",
+      "title": "December 2026 update to the 2026 ESOO",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/forecasting-and-reliability/nem-electricity-statement-of-opportunities-esoo",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
+      "category": "report",
+      "summary": "AEMO published an update to the 2026 ESOO on 1 December 2026 reflecting Snowy Hydro's rescheduled full commissioning date for Snowy 2.0, moved from December 2028 to September 2029, with a revised results workbook.",
+      "published": "2026-12-01",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "aemo",
+      "enriched": true,
+      "first_seen": "2026-12-26T07:03:51+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-01"
+    },
+    {
       "id": "01e12d75e65b",
       "title": "Plans to decommission Australia's biggest coal generator sent to federal government for approval",
       "url": "https://reneweconomy.com.au/plans-to-decommission-australias-biggest-coal-generator-sent-to-federal-government-for-approval/",
@@ -9929,7 +9982,7 @@
       "jurisdiction": "NEM",
       "category": "report",
       "summary": "AEMO has released the 2026 Transition Plan for System Security, combining its system strength, inertia, NSCAS and transition planning reports for the NEM. It sets out security requirements over at least the next ten years.",
-      "published": "",
+      "published": "2026-12-01",
       "deadline": "",
       "event_date": "",
       "importance": "medium",
