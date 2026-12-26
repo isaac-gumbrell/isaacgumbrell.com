@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T07:03:51+08:00",
-  "generated_label": "26 Dec 2026, 7:17 AM AWST",
+  "generated_at": "2026-12-27T00:31:52+08:00",
+  "generated_label": "27 Dec 2026, 12:44 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -37,18 +37,64 @@
     "pv magazine Australia"
   ],
   "errors": [
-    "AEMO (https://www.aemo.com.au/newsroom/media-release): 403 Client Error: None for url: https://www.aemo.com.au/newsroom/media-release",
-    "AEMO Services (ASL) (https://asl.org.au/news): 403 Client Error: None for url: https://asl.org.au/news",
-    "AEMO Services (ASL) (https://asl.org.au/tenders): 403 Client Error: None for url: https://asl.org.au/tenders",
     "AER (https://www.aer.gov.au/news): HTTPSConnectionPool(host='www.aer.gov.au', port=443): Read timed out. (read timeout=60)",
     "Federal Minister for Climate Change and Energy (https://minister.dcceew.gov.au/bowen/media-releases): HTTPSConnectionPool(host='minister.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
-    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "252df1e1ef39",
+      "title": "Workshop for AEMO's IASR (2028 Integrated System Plan)",
+      "url": "https://luma.com/nf35y343",
+      "source": "Energy Together Webinars",
+      "jurisdiction": "NEM",
+      "category": "event",
+      "summary": "Online workshop on 21 January 2027, 10am–12pm AEDT, on AEMO's draft 2027 Inputs, Assumptions and Scenarios Report for the 2028 ISP, aimed at the community energy sector. Submissions on the draft IASR close 4 February 2027.",
+      "published": "",
+      "deadline": "",
+      "event_date": "2027-01-21",
+      "importance": "low",
+      "topics": [
+        "renewables",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "events",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "2027-01-21",
+      "actionable": true,
+      "sort_date": "2026-12-27"
+    },
+    {
+      "id": "44a3ae3edba1",
+      "title": "Collapse of Victorian energy company Cyanergy referred to Australian Federal Police",
+      "url": "https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096",
+      "source": "ABC News",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Creditors have referred the collapse of Melbourne solar and energy-efficiency installer Cyanergy to the Australian Federal Police, ASIC and AUSTRAC. Liquidators say the company, which operated under Victoria's Energy Upgrades scheme, owed about $17 million.",
+      "published": "2026-12-25",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "consumer_energy",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-25"
+    },
     {
       "id": "48623c845b2c",
       "title": "Kalgoorlie-Boulder hit with miserable power outage in 38C Christmas heat as 16,000 affected",
@@ -98,6 +144,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-25"
+    },
+    {
+      "id": "937a82d8f2f2",
+      "title": "Woodside agrees to sell Browse interest to XRG",
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/078770r3yz2439.pdf",
+      "source": "Woodside Energy",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Woodside has agreed to sell a 10.67 per cent interest in the Browse joint venture to Abu Dhabi's XRG for US$225 million, plus US$175 million payable on first LNG. Woodside retains 30.6 per cent and operatorship.",
+      "published": "2026-12-24",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-24"
     },
     {
       "id": "c5e223953063",
@@ -603,6 +673,32 @@
       "sort_date": "2026-12-23"
     },
     {
+      "id": "592769deaec5",
+      "title": "Lacour Energy wins approval for $2b West Arthur wind farm and giant battery near Collie",
+      "url": "https://thewest.com.au/business/energy/lacour-energy-wins-approval-for-2b-west-arthur-wind-farm-and-giant-battery-near-collie-c-23331313",
+      "source": "The West Australian",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Lacour Energy has won planning approval for a $2 billion wind farm near Collie with up to 92 turbines and a large battery. Concerns remain over noise, bushfire risk and neighbouring properties.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "storage",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
+    },
+    {
       "id": "ccd1f970130d",
       "title": "AER sets scope for 2029–34 electricity network review",
       "url": "https://www.aer.gov.au/news/articles/communications/aer-sets-scope-2029-34-electricity-network-review",
@@ -980,6 +1076,56 @@
       "due": "2027-02-09",
       "actionable": true,
       "sort_date": "2026-12-22"
+    },
+    {
+      "id": "23bfc2d6df7b",
+      "title": "WA mid-year budget review: $10b for power infrastructure but full cost of transition unknown",
+      "url": "https://thewest.com.au/business/energy/wa-mid-year-budget-review-10b-for-power-infrastructure-but-full-cost-of-transition-unknown-c-23327420",
+      "source": "The West Australian",
+      "jurisdiction": "WA",
+      "category": "political",
+      "summary": "Western Australia's mid-year budget review commits $10 billion over four years to power infrastructure. Treasurer Rita Saffioti said the full cost of the state's energy transition is not yet known.",
+      "published": "2026-12-21",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-21"
+    },
+    {
+      "id": "d6165908f173",
+      "title": "EPA gives nod to major new Alinta Energy power station at Cataby in the Wheatbelt",
+      "url": "https://thewest.com.au/business/energy/epa-gives-nod-to-major-new-alinta-energy-power-station-at-cataby-in-the-wheatbelt--c-23326170",
+      "source": "The West Australian",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Western Australia's environmental regulator has recommended approval of Alinta Energy's Cataby power station, a 500MW gas plant made up of one 200MW gas turbine and fifteen 20MW reciprocating engines.",
+      "published": "2026-12-21",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "generation",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-21"
     },
     {
       "id": "232b69d9d917",
@@ -4893,6 +5039,30 @@
       "sort_date": "2026-12-12"
     },
     {
+      "id": "c9b6066f47fd",
+      "title": "Federal Court rejects activists' challenge to North West Shelf gas extension",
+      "url": "https://thewest.com.au/business/energy/federal-court-rejects-environmentalists-activists-challenge-to-woodside-energys-north-west-shelf-extension-c-23284027",
+      "source": "The West Australian",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "The Federal Court has rejected environmental groups' challenges to the Commonwealth's decision allowing Woodside's North West Shelf gas project to operate until 2070.",
+      "published": "2026-12-11",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-11"
+    },
+    {
       "id": "c0fee2ad56b7",
       "title": "Sustainable changes to provide ongoing support for Labor's successful Cheaper Home Batteries",
       "url": "https://minister.dcceew.gov.au/bowen/media-releases/sustainable-changes-provide-ongoing-support-labors-successful-cheaper-home-batteries",
@@ -6083,6 +6253,56 @@
       "due": "2027-02-24",
       "actionable": true,
       "sort_date": "2026-12-10"
+    },
+    {
+      "id": "25902a2d1853",
+      "title": "Joint media release: Review of the New Vehicle Efficiency Standard",
+      "url": "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-review-new-vehicle-efficiency-standard",
+      "source": "Minister for Climate Change and Energy",
+      "jurisdiction": "National",
+      "category": "consultation",
+      "summary": "The Australian Government has launched the statutory review of the New Vehicle Efficiency Standard, publishing a discussion paper and terms of reference and inviting submissions from motorists, industry and stakeholders.",
+      "published": "2026-12-09",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "emissions",
+        "consumer_energy"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": true,
+      "sort_date": "2026-12-09"
+    },
+    {
+      "id": "8eea7b68bec3",
+      "title": "News from Transpower - December 2026",
+      "url": "https://www.transpower.co.nz/news/news-transpower-december-2026",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "report",
+      "summary": "Transpower's December update covers the released System Operator Strategy and planning for growing electricity use across Auckland.",
+      "published": "2026-12-09",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-27T00:31:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-09"
     },
     {
       "id": "c62d42379c65",
