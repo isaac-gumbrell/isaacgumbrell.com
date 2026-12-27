@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T00:31:52+08:00",
-  "generated_label": "27 Dec 2026, 12:44 AM AWST",
+  "generated_at": "2026-12-27T15:23:52+08:00",
+  "generated_label": "27 Dec 2026, 3:38 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -5037,6 +5037,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-12"
+    },
+    {
+      "id": "d5aca1572a2e",
+      "title": "Energy and Climate Change Ministerial Council meeting and communique – 11 December 2026",
+      "url": "https://www.energy.gov.au/energy-and-climate-change-ministerial-council/meetings-and-communiques",
+      "source": "energy.gov.au (ECMC)",
+      "jurisdiction": "National",
+      "category": "political",
+      "summary": "Energy ministers met on 11 December 2026, with Queensland dissenting, and agreed to defer legislating the NEM wholesale market reforms to February 2027 while conducting a short targeted review of the draft Bill.",
+      "published": "2026-12-11",
+      "deadline": "",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "rules",
+        "consumer_energy"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-27T15:23:52+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-11"
     },
     {
       "id": "c9b6066f47fd",
