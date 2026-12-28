@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T04:46:02+08:00",
-  "generated_label": "28 Dec 2026, 4:58 AM AWST",
+  "generated_at": "2026-12-28T17:57:21+08:00",
+  "generated_label": "28 Dec 2026, 6:08 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -42,8 +42,7 @@
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
-    "Electricity Authority (NZ) (https://www.ea.govt.nz/consultations/): 502 Server Error: Bad Gateway for url: https://www.ea.govt.nz/consultations/"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
     {
@@ -672,6 +671,32 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-23"
+    },
+    {
+      "id": "e552627c8670",
+      "title": "Mercury's hedge pricing assumptions under scrutiny by Electricity Authority",
+      "url": "https://www.businessdesk.co.nz/news/mercurys-hedge-pricing-assumptions-under-scrutiny-by-electricity-authority/I25AKEH3M5D3HBZDAZ7D7VRRJM/",
+      "source": "BusinessDesk",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "The Electricity Authority's first hedge-pricing report flagged a dozen areas for scrutiny, finding Mercury's assumed hedge costs were 21.4% below its reference prices. It has written to Contact, Genesis, Mercury and Meridian seeking further explanation.",
+      "published": "2026-12-22",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "rules",
+        "prices",
+        "retail"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-28T17:57:21+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-22"
     },
     {
       "id": "592769deaec5",
@@ -5668,6 +5693,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-11"
+    },
+    {
+      "id": "59a2e6c41da4",
+      "title": "HVDC Control System renewal – consultation",
+      "url": "https://www.transpower.co.nz/projects/hvdc-link-upgrade-programme-investigation/hvdc-control-system-renewal",
+      "source": "Transpower",
+      "jurisdiction": "NZ",
+      "category": "consultation",
+      "summary": "Transpower seeks feedback on a proposed $340 million renewal of the HVDC control system, brought forward two years to run with the Cook Strait cable upgrade. Submissions close 12 February 2027; a Stage 2 major capex proposal to the Commerce Commission is planned for 2027.",
+      "published": "2026-12-10",
+      "deadline": "2027-02-12",
+      "event_date": "",
+      "importance": "high",
+      "topics": [
+        "networks",
+        "reliability"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "nz_market",
+      "enriched": true,
+      "first_seen": "2026-12-28T17:57:21+08:00",
+      "due": "2027-02-12",
+      "actionable": true,
+      "sort_date": "2026-12-10"
     },
     {
       "id": "f591ce800019",
