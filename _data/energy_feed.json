@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T17:57:21+08:00",
-  "generated_label": "28 Dec 2026, 6:08 PM AWST",
+  "generated_at": "2026-12-29T11:47:06+08:00",
+  "generated_label": "29 Dec 2026, 11:59 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -42,9 +42,35 @@
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
+    {
+      "id": "8a73b20ae13a",
+      "title": "Joint media release: WA blows past the rest in wind farm construction",
+      "url": "https://minister.dcceew.gov.au/wilson/media-releases/joint-media-release-wa-blows-past-rest-wind-farm-construction",
+      "source": "Ministers (DCCEEW)",
+      "jurisdiction": "WA",
+      "category": "political",
+      "summary": "Seven of the 13 onshore wind projects over 30 MW under construction nationally are in WA, totalling almost 1.2 GW, said Assistant Minister Josh Wilson and WA Minister Amber-Jade Sanderson. A further six WA wind projects worth 2.7 GW are approved but not yet under construction.",
+      "published": "2026-12-28",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-29T11:47:06+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-28"
+    },
     {
       "id": "252df1e1ef39",
       "title": "Workshop for AEMO's IASR (2028 Integrated System Plan)",
@@ -7297,7 +7323,7 @@
       "summary": "AEMO is consulting on the draft 2027 Gas Infrastructure Options Report, covering east coast gas infrastructure needs. Submissions close 4 February 2027.",
       "published": "2026-12-08",
       "deadline": "2027-02-04",
-      "event_date": "",
+      "event_date": "2027-01-18",
       "importance": "medium",
       "topics": [
         "gas"
@@ -7307,7 +7333,7 @@
       "origin": "source",
       "enriched": true,
       "first_seen": "2026-12-07T23:44:24+08:00",
-      "due": "2027-02-04",
+      "due": "2027-01-18",
       "actionable": true,
       "sort_date": "2026-12-08"
     },
