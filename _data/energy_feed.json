@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T11:47:06+08:00",
-  "generated_label": "29 Dec 2026, 11:59 AM AWST",
+  "generated_at": "2026-12-30T04:52:08+08:00",
+  "generated_label": "30 Dec 2026, 5:04 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -42,10 +42,34 @@
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
-    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "aba271459c2b",
+      "title": "Copenhagen Infrastructure of Denmark acquires Gawara Baya project in Australia",
+      "url": "https://www.akm.ru/eng/news/copenhagen-infrastructure-of-denmark-acquires-gawara-baya-project-in-australia-/",
+      "source": "AK&M",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "Copenhagen Infrastructure Partners has agreed to acquire Windlab's Gawara Baya project in Queensland, backed by $1.2 billion of debt from 10 banks. The project comprises 408 MW of wind plus a 104 MW battery, with commissioning targeted for 2030.",
+      "published": "2026-12-29",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "storage"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-30T04:52:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-29"
+    },
     {
       "id": "8a73b20ae13a",
       "title": "Joint media release: WA blows past the rest in wind farm construction",
@@ -1493,7 +1517,7 @@
       "category": "event",
       "summary": "AEMO webinar on 18 January 2027 covering the Draft 2027 Inputs, Assumptions and Scenarios Report and Gas Infrastructure Options Report, released for consultation on 8 December 2026. Submissions on the draft reports are due 4 February 2027.",
       "published": "",
-      "deadline": "",
+      "deadline": "2027-02-04",
       "event_date": "2027-01-18",
       "importance": "medium",
       "topics": [
@@ -1659,6 +1683,33 @@
       "due": "2027-03-04",
       "actionable": true,
       "sort_date": "2026-12-19"
+    },
+    {
+      "id": "77839fe801dc",
+      "title": "CEFC ends 2026 on a renewables high",
+      "url": "https://www.cefc.com.au/media/media-release/cefc-ends-2026-on-a-renewables-high/",
+      "source": "CEFC",
+      "jurisdiction": "National",
+      "category": "report",
+      "summary": "The CEFC committed more than $670 million to large-scale wind, solar and battery projects in the first half of FY27. Investments span Victoria, Queensland, NSW and WA, including Mortlake Energy Hub, Kondain and Narrogin wind farms and a $100 million Neoen portfolio financing.",
+      "published": "2026-12-18",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "storage",
+        "generation",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-12-30T04:52:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-18"
     },
     {
       "id": "c93bcd72288f",
@@ -2536,6 +2587,31 @@
       "sort_date": "2026-12-18"
     },
     {
+      "id": "88f028153010",
+      "title": "Panel for Environmental Impact Statement (EIS) studies for EnergyCo - SR01511",
+      "url": "https://buy.nsw.gov.au/prcOpportunity/DD6541FD-BAA4-4133-B2E33EE049BAC761",
+      "source": "Energy Corporation of NSW (EnergyCo)",
+      "jurisdiction": "NEM",
+      "category": "tender",
+      "summary": "EnergyCo is establishing a panel for Environmental Impact Statement studies and related planning and technical advisory services for the New England Renewable Energy Zone, including first works for Tranche 1 generator connections. Tenders close 29 January 2027.",
+      "published": "2026-12-17",
+      "deadline": "2027-01-29",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "renewables",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-30T04:52:08+08:00",
+      "due": "2027-01-29",
+      "actionable": true,
+      "sort_date": "2026-12-17"
+    },
+    {
       "id": "80711c24a305",
       "title": "Southland Security of Supply Analysis",
       "url": "https://static.transpower.co.nz/public/bulk-upload/documents/Southland%20Security%20of%20Supply%20Analysis.pdf",
@@ -3143,6 +3219,31 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-17"
+    },
+    {
+      "id": "27baa5593201",
+      "title": "Clean Energy Link - North December 2026 update",
+      "url": "https://letstalkpower.westernpower.com.au/clean-energy-link-north/clean-energy-link-north-december-2026-update",
+      "source": "Western Power",
+      "jurisdiction": "WA",
+      "category": "news",
+      "summary": "Western Power reports construction underway on 132kV lines and terminals from Padbury to Three Springs, with Northern Terminal nearing pre-commissioning and Regans Terminal on track to be the first completed. Works pause 21 December to 4 January 2027.",
+      "published": "2026-12-16",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "networks",
+        "renewables"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "wa_politics",
+      "enriched": true,
+      "first_seen": "2026-12-30T04:52:08+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-16"
     },
     {
       "id": "2627eb9316ba",
@@ -4966,7 +5067,7 @@
       "category": "news",
       "summary": "The Authority determined Genesis Energy was the causer of the 4 August 2026 under-frequency event, when Huntly Unit 4's 236 MW disconnection took North Island frequency to 49.235 Hz. The event charge is $219,887.50, with disputes due by 29 December 2026.",
       "published": "2026-12-14",
-      "deadline": "",
+      "deadline": "2026-12-29",
       "event_date": "",
       "importance": "low",
       "topics": [
@@ -4979,8 +5080,8 @@
       "origin": "nz_market",
       "enriched": true,
       "first_seen": "2026-12-14T14:32:20+08:00",
-      "due": "",
-      "actionable": false,
+      "due": "2026-12-29",
+      "actionable": true,
       "sort_date": "2026-12-14"
     },
     {
@@ -5163,6 +5264,32 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-12"
+    },
+    {
+      "id": "d28a69422662",
+      "title": "Access Allocation Advisory and Delivery Support Services for the Renewable Energy Zone (REZ) Access Schemes - SR01523",
+      "url": "https://buy.nsw.gov.au/prcOpportunity/318BA12B-5D46-4DB4-8AE131F94AAEDF6C",
+      "source": "Energy Corporation of NSW (EnergyCo)",
+      "jurisdiction": "NEM",
+      "category": "tender",
+      "summary": "EnergyCo seeks providers for access allocation advisory and delivery support across four declared NSW Renewable Energy Zone access schemes, covering commercial, delivery and technical advisory packages. Responses close 29 January 2027.",
+      "published": "2026-12-11",
+      "deadline": "2027-01-29",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "generation",
+        "networks",
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-30T04:52:08+08:00",
+      "due": "2027-01-29",
+      "actionable": true,
+      "sort_date": "2026-12-11"
     },
     {
       "id": "d5aca1572a2e",
@@ -11614,6 +11741,32 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-11-27"
+    },
+    {
+      "id": "cfe3f6c6513b",
+      "title": "Submit an unsolicited proposal for Type 2 Transitional Services",
+      "url": "https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/nem-forecasting-and-planning/transition-planning/transitional-services---type-2-services/submit-an-unsolicited-proposal-for-type-2-transitional-services",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
+      "category": "tender",
+      "summary": "AEMO accepts expressions of interest and unsolicited proposals for Type 2 Transitional Services that trial new technologies to manage NEM power system security. The EOI form was updated 26 November 2026 and proposals can be lodged at any time.",
+      "published": "2026-11-26",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "networks",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "tenders",
+      "enriched": true,
+      "first_seen": "2026-12-30T04:52:08+08:00",
+      "due": "",
+      "actionable": true,
+      "sort_date": "2026-11-26"
     },
     {
       "id": "f44d7e677781",
