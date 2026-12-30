@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T17:31:40+08:00",
-  "generated_label": "30 Dec 2026, 5:43 PM AWST",
+  "generated_at": "2026-12-31T07:46:20+08:00",
+  "generated_label": "31 Dec 2026, 7:58 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -45,6 +45,79 @@
     "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
   ],
   "items": [
+    {
+      "id": "450152595ed5",
+      "title": "Energy Club WA Toastmasters – EOI",
+      "url": "https://energyclubwa.wildapricot.org/event-6930879",
+      "source": "Energy Club WA",
+      "jurisdiction": "WA",
+      "category": "event",
+      "summary": "Energy Club WA Toastmasters session in Perth CBD on 4 February 2027 from 7:30am to 9am, with expressions of interest open for members. It is a professional development and networking event for the WA energy industry.",
+      "published": "",
+      "deadline": "",
+      "event_date": "2027-02-04",
+      "importance": "low",
+      "topics": [
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "events",
+      "enriched": true,
+      "first_seen": "2026-12-31T07:46:20+08:00",
+      "due": "2027-02-04",
+      "actionable": true,
+      "sort_date": "2026-12-31"
+    },
+    {
+      "id": "b968dd1a64c9",
+      "title": "NEM-wide 'Market Demand' above 32GW on a hot 'holiday day', Tuesday 29 December 2026",
+      "url": "https://wattclarity.com.au/articles/2026/12/29dec-demand-32gw/",
+      "source": "WattClarity",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "High temperatures across several states pushed NEM-wide operational demand above 32,000 MW on Tuesday 29 December, despite subdued commercial consumption over the holiday period.",
+      "published": "2026-12-29",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-31T07:46:20+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-29"
+    },
+    {
+      "id": "ce4b92856bab",
+      "title": "AEMO procures more Regulation Raise to combat frequency weakness on Tuesday 29 December 2026",
+      "url": "https://wattclarity.com.au/articles/2026/12/29dec-frequencyweakness-fcasincrease/",
+      "source": "WattClarity",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "AEMO increased Regulation Raise FCAS enablement from 16:10 on 29 December to address weakened frequency control, the second such occurrence in eight days.",
+      "published": "2026-12-29",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "reliability"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-31T07:46:20+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-29"
+    },
     {
       "id": "aba271459c2b",
       "title": "Copenhagen Infrastructure of Denmark acquires Gawara Baya project in Australia",
@@ -1200,6 +1273,31 @@
       "due": "2027-02-09",
       "actionable": true,
       "sort_date": "2026-12-22"
+    },
+    {
+      "id": "afca5a5706c3",
+      "title": "LNG set to overtake gold as price surge inflates export earnings",
+      "url": "https://thewest.com.au/business/energy/lng-set-to-overtake-gold-as-price-surge-inflates-export-earnings-c-23327332",
+      "source": "The West Australian",
+      "jurisdiction": "National",
+      "category": "news",
+      "summary": "New federal forecasts put Australian LNG export earnings above $76 billion by 30 June, up from $70 billion estimated in October and $58 billion in 2025-26.",
+      "published": "2026-12-21",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "gas",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-31T07:46:20+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-21"
     },
     {
       "id": "23bfc2d6df7b",
@@ -4444,6 +4542,31 @@
       "due": "2027-02-26",
       "actionable": true,
       "sort_date": "2026-12-15"
+    },
+    {
+      "id": "19024ec09199",
+      "title": "'Upfront': Cook rejects secrecy claims on generator purchase",
+      "url": "https://thewest.com.au/politics/state-politics/labor-denies-cooking-up-a-gas-conspiracy-after-the-west-australian-exposed-early-purchase-of-generators--c-23295698",
+      "source": "The West Australian",
+      "jurisdiction": "WA",
+      "category": "political",
+      "summary": "Premier Roger Cook has denied the purchase of generators for the planned $1 billion gas-fired Kwinana power station was premature or hidden from taxpayers.",
+      "published": "2026-12-14",
+      "deadline": "",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "gas",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-31T07:46:20+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-14"
     },
     {
       "id": "0552278cc797",
