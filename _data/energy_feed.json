@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T04:52:08+08:00",
-  "generated_label": "30 Dec 2026, 5:04 AM AWST",
+  "generated_at": "2026-12-30T17:31:40+08:00",
+  "generated_label": "30 Dec 2026, 5:43 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -194,6 +194,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-25"
+    },
+    {
+      "id": "1153cd3c5de8",
+      "title": "Ausgrid publishes Distribution and Transmission Annual Planning Report 2026",
+      "url": "https://www.aemo.com.au/consultations/current-and-closed-consultations/ausgrid-publishes-distribution-and-transmission-annual-planning-report-2026",
+      "source": "AEMO",
+      "jurisdiction": "NEM",
+      "category": "report",
+      "summary": "Ausgrid published its combined Distribution and Transmission Annual Planning Report on 24 December 2026, covering a five-year distribution and ten-year transmission planning horizon. It identifies future network needs, proposed solutions and non-network opportunities including RIT-D projects.",
+      "published": "2026-12-24",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "networks"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "source",
+      "enriched": true,
+      "first_seen": "2026-12-30T17:31:40+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-24"
     },
     {
       "id": "937a82d8f2f2",
@@ -721,6 +745,30 @@
       "due": "",
       "actionable": false,
       "sort_date": "2026-12-23"
+    },
+    {
+      "id": "d60483e539ad",
+      "title": "Market Advisory Committee",
+      "url": "https://www.wa.gov.au/government/document-collections/market-advisory-committee",
+      "source": "Energy Policy WA",
+      "jurisdiction": "WA",
+      "category": "event",
+      "summary": "Energy Policy WA has published the Market Advisory Committee's 2027 meeting dates, with the first meeting on 11 February 2027 and further meetings in March, May, June, July, September, November and December.",
+      "published": "",
+      "deadline": "",
+      "event_date": "2027-02-11",
+      "importance": "low",
+      "topics": [
+        "rules"
+      ],
+      "submission_required": false,
+      "updated": "2026-12-22",
+      "origin": "events",
+      "enriched": true,
+      "first_seen": "2026-12-30T17:31:40+08:00",
+      "due": "2027-02-11",
+      "actionable": true,
+      "sort_date": "2026-12-22"
     },
     {
       "id": "e552627c8670",
