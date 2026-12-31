@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T07:46:20+08:00",
-  "generated_label": "31 Dec 2026, 7:58 AM AWST",
+  "generated_at": "2026-12-31T23:27:09+08:00",
+  "generated_label": "31 Dec 2026, 11:40 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -68,6 +68,57 @@
       "due": "2027-02-04",
       "actionable": true,
       "sort_date": "2026-12-31"
+    },
+    {
+      "id": "8785eaed7083",
+      "title": "Large VRE Dispatch Errors (on Tue 22nd and Tue 29th Dec 2026) delivered frequency underperformance",
+      "url": "https://wattclarity.com.au/articles/2026/12/22dec-and-29dec-largedispatcherror/",
+      "source": "WattClarity",
+      "jurisdiction": "NEM",
+      "category": "news",
+      "summary": "WattClarity analysis links large aggregate dispatch errors across semi-scheduled wind and solar on 22 and 29 December 2026 to weakened frequency, prompting AEMO to raise Regulation Raise FCAS.",
+      "published": "2026-12-30",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-31T23:27:09+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-30"
+    },
+    {
+      "id": "aaa58ab8da8d",
+      "title": "Meridian Energy chief Mike Roan says electricity supply is more secure after billions spent on building renewable generation",
+      "url": "https://www.nzherald.co.nz/business/companies/energy/meridian-energy-chief-mike-roan-says-electricity-supply-is-more-secure-after-billions-spent-on-building-renewable-generation/premium/X2BPUT7535AADHJBPQPDPVL2SI/",
+      "source": "NZ Herald",
+      "jurisdiction": "NZ",
+      "category": "news",
+      "summary": "Meridian chief executive Mike Roan says 2026 was a turning point for NZ supply security, with 2027-2029 forward prices falling sharply and commercial customers renewing since May seeing cuts of up to 30%.",
+      "published": "2026-12-29",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "prices",
+        "reliability",
+        "generation"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "industry_news",
+      "enriched": true,
+      "first_seen": "2026-12-31T23:27:09+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-29"
     },
     {
       "id": "b968dd1a64c9",
@@ -15053,31 +15104,6 @@
       "sort_date": "2026-11-19"
     },
     {
-      "id": "c8c00af318d9",
-      "title": "Proposed updates to swimming pool pumps energy efficiency regulations",
-      "url": "https://consult.dcceew.gov.au/proposed-updates-to-swimming-pool-pumps-energy-efficiency-regulations",
-      "source": "DCCEEW",
-      "jurisdiction": "National",
-      "category": "consultation",
-      "summary": "DCCEEW seeks feedback on an exposure draft determination for swimming pool pumps under the Greenhouse and Energy Minimum Standards Act 2012. Submissions close 6 January 2027.",
-      "published": "",
-      "deadline": "2027-01-06",
-      "event_date": "",
-      "importance": "low",
-      "topics": [
-        "consumer_energy",
-        "rules"
-      ],
-      "submission_required": true,
-      "updated": "",
-      "origin": "federal_policy",
-      "enriched": true,
-      "first_seen": "2026-11-19T04:41:05+08:00",
-      "due": "2027-01-06",
-      "actionable": true,
-      "sort_date": "2026-11-19"
-    },
-    {
       "id": "f318e671f6e9",
       "title": "Expression of Interest: Bulk Distillate Fuel Supply",
       "url": "https://scryve.io/tenders/wa/expression-of-interest-bulk-distillate-fuel-supply-631464",
@@ -15632,6 +15658,31 @@
       "enriched": true,
       "first_seen": "2026-11-19T19:52:18+08:00",
       "due": "2026-10-13",
+      "actionable": true,
+      "sort_date": "2026-11-17"
+    },
+    {
+      "id": "c8c00af318d9",
+      "title": "Proposed updates to swimming pool pumps energy efficiency regulations",
+      "url": "https://consult.dcceew.gov.au/proposed-updates-to-swimming-pool-pumps-energy-efficiency-regulations",
+      "source": "DCCEEW",
+      "jurisdiction": "National",
+      "category": "consultation",
+      "summary": "DCCEEW seeks feedback on an exposure draft determination for swimming pool pumps under the Greenhouse and Energy Minimum Standards Act 2012. Submissions close 6 January 2027.",
+      "published": "2026-11-17",
+      "deadline": "2027-01-06",
+      "event_date": "",
+      "importance": "low",
+      "topics": [
+        "consumer_energy",
+        "rules"
+      ],
+      "submission_required": true,
+      "updated": "",
+      "origin": "federal_policy",
+      "enriched": true,
+      "first_seen": "2026-11-19T04:41:05+08:00",
+      "due": "2027-01-06",
       "actionable": true,
       "sort_date": "2026-11-17"
     },
