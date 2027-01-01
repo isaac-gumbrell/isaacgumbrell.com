@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:27:09+08:00",
-  "generated_label": "31 Dec 2026, 11:40 PM AWST",
+  "generated_at": "2027-01-01T10:51:45+08:00",
+  "generated_label": "1 Jan 2027, 11:06 AM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -4050,6 +4050,32 @@
       "sort_date": "2026-12-16"
     },
     {
+      "id": "1d0d71d1449f",
+      "title": "Preliminary Report – WEM Real-Time Market Suspension on 3 December 2026",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/wem/incident-reports/wem-market-suspension-20261203-pir.pdf?rev=deb29586d3f542a09586973ddc35787e&sc_lang=en",
+      "source": "AEMO",
+      "jurisdiction": "WA",
+      "category": "report",
+      "summary": "AEMO has published its preliminary incident report into the WEM real-time market suspension that occurred in the SWIS on 3 December 2026. Any ESM Rule or WEM Procedure changes AEMO considers necessary are to be set out in the report.",
+      "published": "2026-12-15",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "rules",
+        "prices"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "aemo",
+      "enriched": true,
+      "first_seen": "2027-01-01T10:51:45+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-15"
+    },
+    {
       "id": "e065cf4cae3a",
       "title": "Consultation open: Rule Change Proposal GRC_2026_01",
       "url": "https://www.wa.gov.au/government/announcements/consultation-open-rule-change-proposal-grc202601",
@@ -7152,6 +7178,32 @@
       "due": "",
       "actionable": true,
       "sort_date": "2026-12-09"
+    },
+    {
+      "id": "46d26bbd6ee8",
+      "title": "Final Report – Energy storage management and gas transmission constraints (25 August 2025 incident)",
+      "url": "https://www.aemo.com.au/-/media/files/electricity/wem/incident-reports/energy-storage-management-and-gas-transmission-constraints-on-25-august-2025.pdf?rev=f49da3eca7d349c983b17e775faa7fd5&sc_lang=en",
+      "source": "AEMO",
+      "jurisdiction": "WA",
+      "category": "report",
+      "summary": "AEMO has published its final WEM incident report into energy storage management and gas transmission constraints affecting the SWIS on 25 August 2025, including any rule or procedure changes it considers necessary.",
+      "published": "2026-12-08",
+      "deadline": "",
+      "event_date": "",
+      "importance": "medium",
+      "topics": [
+        "reliability",
+        "storage",
+        "gas"
+      ],
+      "submission_required": false,
+      "updated": "",
+      "origin": "aemo",
+      "enriched": true,
+      "first_seen": "2027-01-01T10:51:45+08:00",
+      "due": "",
+      "actionable": false,
+      "sort_date": "2026-12-08"
     },
     {
       "id": "bafaedaa35ee",
