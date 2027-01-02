@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T04:01:31+08:00",
-  "generated_label": "2 Jan 2027, 4:09 AM AWST",
+  "generated_at": "2027-01-02T15:55:48+08:00",
+  "generated_label": "2 Jan 2027, 4:03 PM AWST",
   "mode": "full",
   "model": "~deepseek/deepseek-flash-latest",
   "sources": [
@@ -42,7 +42,8 @@
     "DCCEEW (https://www.dcceew.gov.au/about/news): HTTPSConnectionPool(host='www.dcceew.gov.au', port=443): Read timed out. (read timeout=60)",
     "energy.gov.au (https://www.energy.gov.au/news/rss): HTTPSConnectionPool(host='www.energy.gov.au', port=443): Read timed out. (read timeout=60)",
     "AusTender (https://www.tenders.gov.au/public_data/rss/rss.xml): 403 Client Error: Forbidden for url: https://www.tenders.gov.au/public_data/rss/rss.xml",
-    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm"
+    "GETS (NZ Government tenders) (https://www.gets.govt.nz/ExternalRSSFeed.htm): 403 Client Error: Forbidden for url: https://www.gets.govt.nz/ExternalRSSFeed.htm",
+    "NZ Government (Beehive) (https://www.beehive.govt.nz/rss.xml): 403 Client Error: Forbidden for url: https://www.beehive.govt.nz/rss.xml"
   ],
   "items": [
     {
